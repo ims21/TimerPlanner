@@ -7,13 +7,14 @@ msgstr ""
 "Project-Id-Version: TimerPlanner\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-23 19:44+0100\n"
-"PO-Revision-Date: 2026-11-13 12:17+0100\n"
+"PO-Revision-Date: 2026-11-30 17:47+0100\n"
 "Last-Translator: ims <ims@openpli.org>\n"
 "Language-Team: Français\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Poedit 3.10\n"
 
 #: ../configuration.py:15
@@ -27,7 +28,7 @@ msgstr "Ajouter"
 
 #: ../settings.py:44
 msgid "Always show rating"
-msgstr ""
+msgstr "Toujours afficher la classification d'âge"
 
 #: ../settings.py:115
 msgid "Apply"
@@ -70,7 +71,7 @@ msgstr "Fermer sans enregistrer les modifications ?"
 
 #: ../settings.py:40
 msgid "Cursor on current service"
-msgstr ""
+msgstr "Curseur sur la chaîne actuelle"
 
 #: ../settings.py:43
 msgid "Default setting for the maximum duration of displayed events."
@@ -91,17 +92,15 @@ msgstr "Supprimer la liste '%s' ?"
 
 #: ../ui.py:300
 msgid "Events alphabetically"
-msgstr ""
+msgstr "Émissions par ordre alphabétique"
 
 #: ../ui.py:300
-#, fuzzy
 msgid "Events by rating"
-msgstr "par classification d'âge"
+msgstr "Émissions par classification d'âge"
 
 #: ../ui.py:300
-#, fuzzy
 msgid "Events by time"
-msgstr "par heure"
+msgstr "Émissions par heure"
 
 #: ../ui.py:239
 msgid "Filter by event duration"
@@ -178,13 +177,12 @@ msgid "Press BLUE to add a service from a bouquet."
 msgstr "Appuyez sur BLEU pour ajouter une chaîne depuis un bouquet."
 
 #: ../ui.py:235
-#, fuzzy
 msgid "Preview service"
-msgstr "Aperçu de la chaîne / retour"
+msgstr "Aperçu de la chaîne"
 
 #: ../ui.py:240
 msgid "Refresh EPG"
-msgstr ""
+msgstr "Actualiser l'EPG"
 
 #: ../services.py:117
 msgid "Remove"
@@ -197,7 +195,7 @@ msgstr "Remplacer la sélection actuelle par la liste '%s' ?"
 
 #: ../ui.py:236
 msgid "Return to original service"
-msgstr ""
+msgstr "Revenir à la chaîne initiale"
 
 #: ../services.py:116
 msgid "Save"
@@ -216,7 +214,7 @@ msgid "Services"
 msgstr "Chaînes"
 
 #: ../services.py:151
-#, fuzzy, python-format
+#, python-format
 msgid "Services: %d"
 msgid_plural "Services: %d"
 msgstr[0] "Chaînes : %d"
@@ -224,7 +222,7 @@ msgstr[1] "Chaînes : %d"
 
 #: ../settings.py:40
 msgid "Set cursor to the currently playing event when opening TimerPlanner."
-msgstr ""
+msgstr "Placer le curseur sur l'émission en cours de diffusion sur la chaîne actuelle à l'ouverture de TimerPlanner."
 
 #: ../ui.py:335 ../services.py:159
 msgid "Settings"
@@ -236,7 +234,7 @@ msgstr "Impossible de charger les paramètres. Corrigez le fichier de configurat
 
 #: ../settings.py:39
 msgid "Show event progress bars for ongoing events."
-msgstr ""
+msgstr "Afficher les barres de progression des émissions en cours."
 
 #: ../settings.py:47
 msgid "Show in channels selection menu"
@@ -264,21 +262,19 @@ msgstr "Afficher le plugin 'TimerPlanner' dans le menu des extensions."
 
 #: ../settings.py:39
 msgid "Show progress bars"
-msgstr ""
+msgstr "Afficher les barres de progression"
 
 #: ../settings.py:44
 msgid "Show rating column regardless of the selected sorting mode."
-msgstr ""
+msgstr "Afficher la colonne de classification d'âge quel que soit le mode de tri sélectionné."
 
 #: ../settings.py:112
-#, fuzzy
 msgid "Temporary maximum event duration. Valid until the plugin is closed."
-msgstr "Réglage temporaire. S'applique uniquement jusqu'à la fermeture de TimerPlanner."
+msgstr "Durée maximale temporaire des émissions. Valable jusqu'à la fermeture du plugin."
 
 #: ../settings.py:111
-#, fuzzy
 msgid "Temporary minimum event duration. Valid until the plugin is closed."
-msgstr "Réglage temporaire. S'applique uniquement jusqu'à la fermeture de TimerPlanner."
+msgstr "Durée minimale temporaire des émissions. Valable jusqu'à la fermeture du plugin."
 
 #: ../services.py:268
 msgid "This service is already selected."
@@ -297,18 +293,16 @@ msgid "TimerPlanner"
 msgstr "TimerPlanner"
 
 #: ../ui.py:341
-#, fuzzy
 msgid "TimerPlanner - Select action"
-msgstr "TimerPlanner v%s - Paramètres"
+msgstr "TimerPlanner - Choisir une action"
 
 #: ../services.py:97 ../services.py:155
 msgid "TimerPlanner - Services"
 msgstr "TimerPlanner - Chaînes"
 
 #: ../settings.py:107
-#, fuzzy
 msgid "TimerPlanner - temporary settings"
-msgstr "TimerPlanner v%s - Paramètres"
+msgstr "TimerPlanner - Paramètres temporaires"
 
 #: ../settings.py:29
 #, python-format
@@ -317,11 +311,11 @@ msgstr "TimerPlanner v%s - Paramètres"
 
 #: ../settings.py:41
 msgid "Update event status every minute"
-msgstr ""
+msgstr "Actualiser l'état des émissions chaque minute"
 
 #: ../settings.py:41
 msgid "Update progress bars and event colors every minute without reloading the EPG list."
-msgstr ""
+msgstr "Actualiser les barres de progression et les couleurs des émissions chaque minute sans recharger la liste EPG."
 
 #: ../ui.py:245 ../ui.py:465
 msgid "Zap"
