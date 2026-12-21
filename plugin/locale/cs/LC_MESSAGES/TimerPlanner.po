@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-23 19:44+0100\n"
-"PO-Revision-Date: 2026-11-22 10:55+0100\n"
+"POT-Creation-Date: 2026-12-21 08:17+0100\n"
+"PO-Revision-Date: 2026-12-21 08:18+0100\n"
 "Last-Translator: ims <ims@openpli.org>\n"
 "Language-Team: none\n"
 "Language: cs\n"
@@ -313,11 +313,11 @@ msgstr "TimerPlanner v%s - nastavení"
 
 #: ../settings.py:41
 msgid "Update event status every minute"
-msgstr "Aktualizace stav událostí každou minutu"
+msgstr "Aktualizace stavu událostí každou minutu"
 
 #: ../settings.py:41
-msgid "Update progress bars and event colors every minute without reloading the EPG list."
-msgstr "Aktualizovat průběhy a barvy událostí každou minutu bez znovunačítání seznamu EPG."
+msgid "Update progress bars and event colors every minute without reloading EPG data."
+msgstr "Aktualizovat průběhy a barvy událostí každou minutu bez nového načítání EPG dat."
 
 #: ../ui.py:245 ../ui.py:465
 msgid "Zap"
