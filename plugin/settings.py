@@ -38,7 +38,7 @@ class TimerPlannerSetup(Screen, ConfigListScreen, HelpableScreen):
 		if cfg.hide_started.value != "true":
 			menu.append((4 * " " + _("Show progress bars"), cfg.showprogress, _("Show event progress bars for ongoing events.")))
 			menu.append((4 * " " + _("Cursor on current service"), cfg.currentservice, _("Set cursor to the currently playing event when opening TimerPlanner.")))
-			menu.append((4 * " " + _("Update event status every minute"), cfg.update_event_status, _("Update progress bars and event colors every minute without reloading EPG data.")))
+			menu.append((4 * " " + _("Update event status every minute"), cfg.update_event_status, _("Update progress bars and event colors every minute without reloading EPG data. A full update, including reloading EPG data, is performed by pressing '5'.")))
 		menu.append((_("Hide events shorter than"), cfg.minimum_duration, _("Default setting for the minimum duration of displayed events.")))
 		menu.append((_("Hide events longer than"), cfg.maximum_duration, _("Default setting for the maximum duration of displayed events.")))
 		menu.append((_("Always show rating"), cfg.showrating, _("Show rating column regardless of the selected sorting mode.")))

@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TimerPlanner\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 08:17+0100\n"
-"PO-Revision-Date: 2026-12-21 08:20+0100\n"
+"POT-Creation-Date: 2026-12-21 09:23+0100\n"
+"PO-Revision-Date: 2026-12-21 09:25+0100\n"
 "Last-Translator: ims <ims@openpli.org>\n"
 "Language-Team: Nederlands\n"
 "Language: nl\n"
@@ -314,8 +314,8 @@ msgid "Update event status every minute"
 msgstr "Programmastatus elke minuut bijwerken"
 
 #: ../settings.py:41
-msgid "Update progress bars and event colors every minute without reloading EPG data."
-msgstr "Voortgangsbalken en programmakleuren elke minuut bijwerken zonder de EPG-gegevens opnieuw te laden."
+msgid "Update progress bars and event colors every minute without reloading EPG data. A full update, including reloading EPG data, is performed by pressing '5'."
+msgstr "Voortgangsbalken en programmakleuren elke minuut bijwerken zonder de EPG-gegevens opnieuw te laden. Een volledige update, inclusief het opnieuw laden van de EPG-gegevens, wordt uitgevoerd door op toets '5' te drukken."
 
 #: ../ui.py:245 ../ui.py:465
 msgid "Zap"
