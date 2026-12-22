@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 09:23+0100\n"
-"PO-Revision-Date: 2026-12-21 09:24+0100\n"
+"POT-Creation-Date: 2026-12-22 20:59+0100\n"
+"PO-Revision-Date: 2026-12-22 20:59+0100\n"
 "Last-Translator: ims <ims@openpli.org>\n"
 "Language-Team: none\n"
 "Language: cs\n"
@@ -27,17 +27,17 @@ msgstr ""
 msgid "Add"
 msgstr "Přidat"
 
-#: ../settings.py:44
+#: ../settings.py:45
 msgid "Always show rating"
 msgstr "Vždy zobrazovat minimální věk"
 
-#: ../settings.py:115
+#: ../settings.py:116
 msgid "Apply"
 msgstr "Použít"
 
 #: ../services.py:115
 msgid "Cancel"
-msgstr ""
+msgstr "Zavřít"
 
 #: ../services.py:167
 #, python-format
@@ -66,7 +66,7 @@ msgstr ""
 "Nelze uložit nastavení TimerPlanner:\n"
 "%s"
 
-#: ../settings.py:83 ../services.py:291
+#: ../settings.py:84 ../services.py:291
 msgid "Close without saving changes?"
 msgstr "Zavřít bez uložení?"
 
@@ -119,11 +119,11 @@ msgstr "Dokončené a probíhající"
 msgid "Hide events"
 msgstr "Skrývat pořady"
 
-#: ../settings.py:43 ../settings.py:112
+#: ../settings.py:43 ../settings.py:113
 msgid "Hide events longer than"
 msgstr "Nezobrazovat pořady delší než"
 
-#: ../settings.py:42 ../settings.py:111
+#: ../settings.py:42 ../settings.py:112
 msgid "Hide events shorter than"
 msgstr "Nezobrazovat pořady kratší než"
 
@@ -148,13 +148,13 @@ msgstr "Načíst seznam"
 msgid "MENU"
 msgstr ""
 
-#: ../settings.py:62
+#: ../settings.py:63
 msgid "Maximum event duration must not be shorter than minimum event duration."
 msgstr "Nastavená maximální délka nesmí být kratší než nastavené minimum."
 
 #: ../configuration.py:8
 msgid "No"
-msgstr ""
+msgstr "Ne"
 
 #: ../configuration.py:15
 msgid "No limit"
@@ -226,7 +226,7 @@ msgstr[2] "Programů: %d"
 msgid "Set cursor to the currently playing event when opening TimerPlanner."
 msgstr "Při otevření pluginu umístit kurzor na právě přehrávaný pořad."
 
-#: ../ui.py:335 ../services.py:159
+#: ../ui.py:350 ../services.py:159
 msgid "Settings"
 msgstr "Nastavení"
 
@@ -234,31 +234,35 @@ msgstr "Nastavení"
 msgid "Settings could not be loaded. Fix the settings file before saving."
 msgstr "Nastavení se nepodařilo načíst. Před uložením opravte soubor s nastavením."
 
+#: ../settings.py:44
+msgid "Show event duration limits"
+msgstr "Zobrazovat limity délky pořadů"
+
 #: ../settings.py:39
 msgid "Show event progress bars for ongoing events."
 msgstr "Zobrazuje se stav u probíhajících pořadů."
 
-#: ../settings.py:47
+#: ../settings.py:48
 msgid "Show in channels selection menu"
 msgstr "Zobrazovat v menu výběru kanálů"
 
-#: ../settings.py:46
+#: ../settings.py:47
 msgid "Show in event menu"
 msgstr "Zobrazovat v event menu"
 
-#: ../settings.py:45
+#: ../settings.py:46
 msgid "Show in extensions menu"
 msgstr "Zobrazovat v menu rozšíření"
 
-#: ../settings.py:47
+#: ../settings.py:48
 msgid "Show plugin 'TimerPlanner' in the channel selection context menu."
 msgstr "Zobrazovat plugin 'TimerPlanner' v menu výběru kanálů."
 
-#: ../settings.py:46
+#: ../settings.py:47
 msgid "Show plugin 'TimerPlanner' in the event menu."
 msgstr "Zobrazovat plugin 'TimerPlanner' v event menu."
 
-#: ../settings.py:45
+#: ../settings.py:46
 msgid "Show plugin 'TimerPlanner' in the extension menu."
 msgstr "Zobrazovat plugin 'TimerPlanner' v menu rozšíření."
 
@@ -266,23 +270,27 @@ msgstr "Zobrazovat plugin 'TimerPlanner' v menu rozšíření."
 msgid "Show progress bars"
 msgstr "Zobrazovat průběhy"
 
-#: ../settings.py:44
+#: ../settings.py:45
 msgid "Show rating column regardless of the selected sorting mode."
 msgstr "Zobrazovat sloupec s minimálním věkem vždy, bez ohledu na režim třídění."
 
-#: ../settings.py:112
+#: ../settings.py:113
 msgid "Temporary maximum event duration. Valid until the plugin is closed."
 msgstr "Maximální dočasná délka zobrazovaných pořadů. Platí do vypnutí pluginu."
 
-#: ../settings.py:111
+#: ../settings.py:112
 msgid "Temporary minimum event duration. Valid until the plugin is closed."
 msgstr "Minimální dočasná délka zobrazovaných pořadů. Platí do vypnutí pluginu."
+
+#: ../settings.py:44
+msgid "The plugin title shows the configured duration limits used to filter events."
+msgstr "V titulku pluginu se zobrazují nastavené limity délky pořadů používané pro jejich filtrování."
 
 #: ../services.py:268
 msgid "This service is already selected."
 msgstr "Tento program je již vybrán."
 
-#: ../ui.py:333
+#: ../ui.py:348
 msgid "Timer Overview"
 msgstr ""
 
@@ -294,7 +302,7 @@ msgstr "Plánovač časovačů pro zvolené programy"
 msgid "TimerPlanner"
 msgstr "TimerPlanner"
 
-#: ../ui.py:341
+#: ../ui.py:356
 msgid "TimerPlanner - Select action"
 msgstr "TimerPlanner - zvolte akci"
 
@@ -302,7 +310,7 @@ msgstr "TimerPlanner - zvolte akci"
 msgid "TimerPlanner - Services"
 msgstr "TimerPlanner - programy"
 
-#: ../settings.py:107
+#: ../settings.py:108
 msgid "TimerPlanner - temporary settings"
 msgstr "TimerPlanner - dočasná nastavení"
 
@@ -319,6 +327,24 @@ msgstr "Aktualizace stavu událostí každou minutu"
 msgid "Update progress bars and event colors every minute without reloading EPG data. A full update, including reloading EPG data, is performed by pressing '5'."
 msgstr "Aktualizovat průběhy a barvy událostí každou minutu bez nového načítání EPG dat. Aktualizace včetně nového načtení EPG dat se provádí klávesou '5'."
 
-#: ../ui.py:245 ../ui.py:465
+#: ../ui.py:245 ../ui.py:480
 msgid "Zap"
 msgstr "Přepnout"
+
+#: ../ui.py:314
+#, python-format
+msgid "from %s"
+msgstr "od %s"
+
+#: ../ui.py:312
+msgid "length"
+msgstr "délka"
+
+#: ../ui.py:317
+msgid "minutes"
+msgstr "minut"
+
+#: ../ui.py:316
+#, python-format
+msgid "to %s"
+msgstr "do %s"

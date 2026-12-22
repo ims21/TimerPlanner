@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TimerPlanner\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 09:23+0100\n"
-"PO-Revision-Date: 2026-12-21 09:25+0100\n"
+"POT-Creation-Date: 2026-12-22 20:59+0100\n"
+"PO-Revision-Date: 2026-12-22 21:02+0100\n"
 "Last-Translator: ims <ims@openpli.org>\n"
 "Language-Team: Nederlands\n"
 "Language: nl\n"
@@ -26,11 +26,11 @@ msgstr "%d min"
 msgid "Add"
 msgstr "Toevoegen"
 
-#: ../settings.py:44
+#: ../settings.py:45
 msgid "Always show rating"
 msgstr "Leeftijdsclassificatie altijd weergeven"
 
-#: ../settings.py:115
+#: ../settings.py:116
 msgid "Apply"
 msgstr "Toepassen"
 
@@ -65,7 +65,7 @@ msgstr ""
 "Kan de instellingen van TimerPlanner niet opslaan:\n"
 "%s"
 
-#: ../settings.py:83 ../services.py:291
+#: ../settings.py:84 ../services.py:291
 msgid "Close without saving changes?"
 msgstr "Afsluiten zonder de wijzigingen op te slaan?"
 
@@ -118,11 +118,11 @@ msgstr "Afgelopen en lopend"
 msgid "Hide events"
 msgstr "Programma's verbergen"
 
-#: ../settings.py:43 ../settings.py:112
+#: ../settings.py:43 ../settings.py:113
 msgid "Hide events longer than"
 msgstr "Verberg programma's langer dan"
 
-#: ../settings.py:42 ../settings.py:111
+#: ../settings.py:42 ../settings.py:112
 msgid "Hide events shorter than"
 msgstr "Verberg programma's korter dan"
 
@@ -147,7 +147,7 @@ msgstr "Lijst laden"
 msgid "MENU"
 msgstr "MENU"
 
-#: ../settings.py:62
+#: ../settings.py:63
 msgid "Maximum event duration must not be shorter than minimum event duration."
 msgstr "De maximale programmaduur mag niet korter zijn dan de minimale programmaduur."
 
@@ -224,7 +224,7 @@ msgstr[1] "Zenders: %d"
 msgid "Set cursor to the currently playing event when opening TimerPlanner."
 msgstr "Plaats de cursor op het programma dat momenteel wordt uitgezonden op de huidige zender bij het openen van TimerPlanner."
 
-#: ../ui.py:335 ../services.py:159
+#: ../ui.py:350 ../services.py:159
 msgid "Settings"
 msgstr "Instellingen"
 
@@ -232,31 +232,35 @@ msgstr "Instellingen"
 msgid "Settings could not be loaded. Fix the settings file before saving."
 msgstr "De instellingen konden niet worden geladen. Herstel het instellingenbestand voordat u opslaat."
 
+#: ../settings.py:44
+msgid "Show event duration limits"
+msgstr "Duurgrenzen voor programma's tonen"
+
 #: ../settings.py:39
 msgid "Show event progress bars for ongoing events."
 msgstr "Voortgangsbalken weergeven voor lopende programma's."
 
-#: ../settings.py:47
+#: ../settings.py:48
 msgid "Show in channels selection menu"
 msgstr "Weergeven in het zenderkeuzemenu"
 
-#: ../settings.py:46
+#: ../settings.py:47
 msgid "Show in event menu"
 msgstr "Weergeven in het programmamenu"
 
-#: ../settings.py:45
+#: ../settings.py:46
 msgid "Show in extensions menu"
 msgstr "Weergeven in het uitbreidingenmenu"
 
-#: ../settings.py:47
+#: ../settings.py:48
 msgid "Show plugin 'TimerPlanner' in the channel selection context menu."
 msgstr "Plugin 'TimerPlanner' weergeven in het contextmenu van de zenderkeuze."
 
-#: ../settings.py:46
+#: ../settings.py:47
 msgid "Show plugin 'TimerPlanner' in the event menu."
 msgstr "Plugin 'TimerPlanner' weergeven in het programmamenu."
 
-#: ../settings.py:45
+#: ../settings.py:46
 msgid "Show plugin 'TimerPlanner' in the extension menu."
 msgstr "Plugin 'TimerPlanner' weergeven in het uitbreidingenmenu."
 
@@ -264,23 +268,27 @@ msgstr "Plugin 'TimerPlanner' weergeven in het uitbreidingenmenu."
 msgid "Show progress bars"
 msgstr "Voortgangsbalken weergeven"
 
-#: ../settings.py:44
+#: ../settings.py:45
 msgid "Show rating column regardless of the selected sorting mode."
 msgstr "De kolom met de leeftijdsclassificatie weergeven, ongeacht de gekozen sorteervolgorde."
 
-#: ../settings.py:112
+#: ../settings.py:113
 msgid "Temporary maximum event duration. Valid until the plugin is closed."
 msgstr "Tijdelijke maximale programmaduur. Geldt totdat de plugin wordt afgesloten."
 
-#: ../settings.py:111
+#: ../settings.py:112
 msgid "Temporary minimum event duration. Valid until the plugin is closed."
 msgstr "Tijdelijke minimale programmaduur. Geldt totdat de plugin wordt afgesloten."
+
+#: ../settings.py:44
+msgid "The plugin title shows the configured duration limits used to filter events."
+msgstr "De titel van de plugin toont de ingestelde duurgrenzen die worden gebruikt om programma's te filteren."
 
 #: ../services.py:268
 msgid "This service is already selected."
 msgstr "Deze zender is al geselecteerd."
 
-#: ../ui.py:333
+#: ../ui.py:348
 msgid "Timer Overview"
 msgstr "Timeroverzicht"
 
@@ -292,7 +300,7 @@ msgstr "Timer planner voor geselecteerde zenders"
 msgid "TimerPlanner"
 msgstr "TimerPlanner"
 
-#: ../ui.py:341
+#: ../ui.py:356
 msgid "TimerPlanner - Select action"
 msgstr "TimerPlanner - Actie kiezen"
 
@@ -300,7 +308,7 @@ msgstr "TimerPlanner - Actie kiezen"
 msgid "TimerPlanner - Services"
 msgstr "TimerPlanner - Zenders"
 
-#: ../settings.py:107
+#: ../settings.py:108
 msgid "TimerPlanner - temporary settings"
 msgstr "TimerPlanner - Tijdelijke instellingen"
 
@@ -317,6 +325,24 @@ msgstr "Programmastatus elke minuut bijwerken"
 msgid "Update progress bars and event colors every minute without reloading EPG data. A full update, including reloading EPG data, is performed by pressing '5'."
 msgstr "Voortgangsbalken en programmakleuren elke minuut bijwerken zonder de EPG-gegevens opnieuw te laden. Een volledige update, inclusief het opnieuw laden van de EPG-gegevens, wordt uitgevoerd door op toets '5' te drukken."
 
-#: ../ui.py:245 ../ui.py:465
+#: ../ui.py:245 ../ui.py:480
 msgid "Zap"
 msgstr "Zappen"
+
+#: ../ui.py:314
+#, python-format
+msgid "from %s"
+msgstr "van %s"
+
+#: ../ui.py:312
+msgid "length"
+msgstr "duur"
+
+#: ../ui.py:317
+msgid "minutes"
+msgstr "minuten"
+
+#: ../ui.py:316
+#, python-format
+msgid "to %s"
+msgstr "tot %s"

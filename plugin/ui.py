@@ -18,7 +18,7 @@ from .epgdata import collect_events, event_key, selection_index, sort_events
 from .services import TimerPlannerServiceEditor, service_name
 from .storage import load_legacy_services, load_services
 
-VERSION = "1.09"
+VERSION = "1.10"
 
 COLOR_GRAY = 0x00D0D0D0
 COLOR_RATING = 0x000080B0
@@ -298,9 +298,24 @@ class TimerPlannerSelection(EPGSelection):
 
 	def updateTitle(self):
 		title = "TimerPlanner - " + (_("Events by time"), _("Events alphabetically"), _("Events by rating"))[self.sort_type]
+		title += self.getEventsLength()
 		if self.filtering:
 			title += " " + self.getTimespanText()
 		self.setTitle(title)
+
+	def getEventsLength(self):
+		if cfg.durations.value:
+			minimum = cfg.minimum_duration.value
+			maximum = cfg.maximum_duration.value
+			if minimum == maximum == "0":
+				return ""
+			txt = _("length")
+			if minimum != "0":
+				txt += " " + _("from %s") % minimum
+			if maximum != "0":
+				txt += " " + _("to %s") % maximum
+			return ", " + txt + " " + _("minutes")
+		return ""
 
 	def setSortDescription(self):
 		EPGSelection.setSortDescription(self)
