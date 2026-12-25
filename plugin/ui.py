@@ -18,7 +18,7 @@ from .epgdata import collect_events, event_key, selection_index, sort_events
 from .services import TimerPlannerServiceEditor, service_name
 from .storage import load_legacy_services, load_services
 
-VERSION = "1.10"
+VERSION = "1.11"
 
 COLOR_GRAY = 0x00D0D0D0
 COLOR_RATING = 0x000080B0
@@ -28,6 +28,7 @@ COLOR_BARS = 0x0000080B0
 COLOR_BARS_BORDER = 0x00808080
 COLOR_CURRENT = 0x00A0F0A0
 COLOR_RETURN = 0x00D060B0
+COLOR_LIMITS = 0x006060A0
 
 class TimerPlannerList(EPGList):
 	"""SingleEPG rows with an additional service column and a shared event list."""
@@ -314,7 +315,7 @@ class TimerPlannerSelection(EPGSelection):
 				txt += " " + _("from %s") % minimum
 			if maximum != "0":
 				txt += " " + _("to %s") % maximum
-			return ", " + txt + " " + _("minutes")
+			return ", " + r"\c%08X%s %s\C" % (COLOR_LIMITS, txt, _("minutes"))
 		return ""
 
 	def setSortDescription(self):
