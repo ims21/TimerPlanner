@@ -18,7 +18,7 @@ from .epgdata import collect_events, event_key, selection_index, sort_events
 from .services import TimerPlannerServiceEditor, service_name
 from .storage import load_legacy_services, load_services
 
-VERSION = "1.11"
+VERSION = "1.12"
 
 COLOR_GRAY = 0x00D0D0D0
 COLOR_RATING = 0x000080B0
@@ -348,6 +348,12 @@ class TimerPlannerSelection(EPGSelection):
 					menu.append((plugin.name, lambda plugin=plugin: self.runPlugin(plugin)))
 		menu.append((_("Timer Overview"), self.openTimerOverview))
 		keys = (["1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "red", "green", "yellow", "blue"] + ["dummy"] * len(menu))[:len(menu)]
+
+# for ColorPicker - begin
+		menu.append(("Color picker (test)", self.openColorPicker))
+		keys.append("dummy")
+# for ColorPicker - end
+
 		menu.append((_("Settings"), self.openSettings))
 		keys.append("menu")
 		def selected(choice):
@@ -355,6 +361,16 @@ class TimerPlannerSelection(EPGSelection):
 				choice[1]()
 		dialog = self.session.openWithCallback(selected, ChoiceBox, list=menu, keys=keys)
 		dialog.setTitle(_("TimerPlanner - Select action"))
+
+# for ColorPicker - begin
+	def openColorPicker(self):
+		from .ColorPicker import ColorPicker
+		self.session.openWithCallback(self.colorPicked, ColorPicker, color="#808080", step=8)
+
+	def colorPicked(self, color):
+		if color is not None:
+			self.session.open(MessageBox, "Selected color: %s" % color, MessageBox.TYPE_INFO)
+# for ColorPicker - end
 
 	def openDurationFilter(self):
 		from .settings import TimerPlannerDurationSetup
