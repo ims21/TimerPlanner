@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 14:36+0100\n"
+"POT-Creation-Date: 2026-12-27 19:11+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -47,11 +47,11 @@ msgstr ""
 msgid "Border color of event progress bars."
 msgstr ""
 
-#: ../services.py:115
+#: ../ColorPicker.py:56 ../services.py:115
 msgid "Cancel"
 msgstr ""
 
-#: ../ColorPicker.py:70
+#: ../ColorPicker.py:77 ../ColorPicker.py:78
 msgid "Cancel color selection"
 msgstr ""
 
@@ -80,7 +80,7 @@ msgstr ""
 msgid "Close without saving changes?"
 msgstr ""
 
-#: ../ColorPicker.py:33 ../ColorPicker.py:89
+#: ../ColorPicker.py:37 ../ColorPicker.py:98
 #, python-format
 msgid "Color adjustment (step %d)"
 msgstr ""
@@ -109,6 +109,10 @@ msgstr ""
 msgid "Color for titles of ongoing events."
 msgstr ""
 
+#: ../ColorPicker.py:150
+msgid "Colored text"
+msgstr ""
+
 #: ../settings.py:48
 msgid "Colors"
 msgstr ""
@@ -117,7 +121,7 @@ msgstr ""
 msgid "Configure the colors used by TimerPlanner."
 msgstr ""
 
-#: ../ColorPicker.py:69
+#: ../ColorPicker.py:76 ../ColorPicker.py:79
 msgid "Confirm selected color"
 msgstr ""
 
@@ -129,12 +133,12 @@ msgstr ""
 msgid "Cursor on current service"
 msgstr ""
 
-#: ../ColorPicker.py:74
+#: ../ColorPicker.py:83
 #, python-format
 msgid "Decrease adjustment step (%s)"
 msgstr ""
 
-#: ../ColorPicker.py:71
+#: ../ColorPicker.py:80
 msgid "Decrease selected RGB component by the current step"
 msgstr ""
 
@@ -163,7 +167,7 @@ msgstr ""
 msgid "Duration limits"
 msgstr ""
 
-#: ../ColorPicker.py:76
+#: ../ColorPicker.py:85
 #, python-format
 msgid "Enter RGB component (0-255), limit for digit: %ss"
 msgstr ""
@@ -221,12 +225,12 @@ msgstr ""
 msgid "Import all services from '%s'"
 msgstr ""
 
-#: ../ColorPicker.py:73
+#: ../ColorPicker.py:82
 #, python-format
 msgid "Increase adjustment step (%s)"
 msgstr ""
 
-#: ../ColorPicker.py:72
+#: ../ColorPicker.py:81
 msgid "Increase selected RGB component by the current step"
 msgstr ""
 
@@ -256,6 +260,14 @@ msgstr ""
 
 #: ../services.py:205
 msgid "No saved service lists."
+msgstr ""
+
+#: ../ColorPicker.py:150
+msgid "Normal text"
+msgstr ""
+
+#: ../ColorPicker.py:57
+msgid "OK"
 msgstr ""
 
 #: ../services.py:46

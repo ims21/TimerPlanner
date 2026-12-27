@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 14:36+0100\n"
-"PO-Revision-Date: 2026-12-27 14:37+0100\n"
+"POT-Creation-Date: 2026-12-27 19:11+0100\n"
+"PO-Revision-Date: 2026-12-27 19:12+0100\n"
 "Last-Translator: ims <ims@openpli.org>\n"
 "Language-Team: none\n"
 "Language: cs\n"
@@ -47,11 +47,11 @@ msgstr "Základní barva pro den, datum a čas a název programu."
 msgid "Border color of event progress bars."
 msgstr "Barva okraje průběhu pořadů."
 
-#: ../services.py:115
+#: ../ColorPicker.py:56 ../services.py:115
 msgid "Cancel"
 msgstr "Zavřít"
 
-#: ../ColorPicker.py:70
+#: ../ColorPicker.py:77 ../ColorPicker.py:78
 msgid "Cancel color selection"
 msgstr "Zrušit nastavení barvy"
 
@@ -86,7 +86,7 @@ msgstr ""
 msgid "Close without saving changes?"
 msgstr "Zavřít bez uložení?"
 
-#: ../ColorPicker.py:33 ../ColorPicker.py:89
+#: ../ColorPicker.py:37 ../ColorPicker.py:98
 #, python-format
 msgid "Color adjustment (step %d)"
 msgstr "Nastavení barvy (krok %d)"
@@ -115,6 +115,10 @@ msgstr "Barva pro dokončené pořady."
 msgid "Color for titles of ongoing events."
 msgstr "Barva pro probíhající pořady."
 
+#: ../ColorPicker.py:150
+msgid "Colored text"
+msgstr "Barevný text"
+
 #: ../settings.py:48
 msgid "Colors"
 msgstr "Barvy"
@@ -123,7 +127,7 @@ msgstr "Barvy"
 msgid "Configure the colors used by TimerPlanner."
 msgstr "Nastavení barev používaných pluginem TimerPlanner."
 
-#: ../ColorPicker.py:69
+#: ../ColorPicker.py:76 ../ColorPicker.py:79
 msgid "Confirm selected color"
 msgstr "Potvrdit zvolenou barvu"
 
@@ -135,12 +139,12 @@ msgstr "Aktuální program"
 msgid "Cursor on current service"
 msgstr "Kurzor na aktuální program"
 
-#: ../ColorPicker.py:74
+#: ../ColorPicker.py:83
 #, python-format
 msgid "Decrease adjustment step (%s)"
 msgstr "Snížit krok změny (%s)"
 
-#: ../ColorPicker.py:71
+#: ../ColorPicker.py:80
 msgid "Decrease selected RGB component by the current step"
 msgstr "Snížit hodnotu vybrané barevné složky o aktuální krok"
 
@@ -169,7 +173,7 @@ msgstr "Opravdu smazat seznam '%s'?"
 msgid "Duration limits"
 msgstr "Limity pořadů"
 
-#: ../ColorPicker.py:76
+#: ../ColorPicker.py:85
 #, python-format
 msgid "Enter RGB component (0-255), limit for digit: %ss"
 msgstr "Zadání barevné složky (0-255), limit na číslici: %ss"
@@ -227,12 +231,12 @@ msgstr "Skrývat dokončené pořady nebo dokončené a probíhající pořady."
 msgid "Import all services from '%s'"
 msgstr "Importovat všechny programy z '%s'"
 
-#: ../ColorPicker.py:73
+#: ../ColorPicker.py:82
 #, python-format
 msgid "Increase adjustment step (%s)"
 msgstr "Zvýšit krok změny (%s)"
 
-#: ../ColorPicker.py:72
+#: ../ColorPicker.py:81
 msgid "Increase selected RGB component by the current step"
 msgstr "Zvýšit hodnotu vybrané barevné složky o aktuální krok"
 
@@ -263,6 +267,14 @@ msgstr "Bez omezení"
 #: ../services.py:205
 msgid "No saved service lists."
 msgstr "Žádný uložený seznam."
+
+#: ../ColorPicker.py:150
+msgid "Normal text"
+msgstr "Normální text"
+
+#: ../ColorPicker.py:57
+msgid "OK"
+msgstr ""
 
 #: ../services.py:46
 msgid "OK: open bouquet and select a service, MENU: Import all services"

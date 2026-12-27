@@ -4,6 +4,7 @@ from Components.ActionMap import HelpableNumberActionMap
 from Components.ConfigList import ConfigListScreen
 from Components.Label import Label
 from Components.ProgressBar import ProgressBar
+from Components.Sources.StaticText import StaticText
 from Components.config import ConfigSlider
 from Screens.HelpMenu import HelpableScreen
 from Screens.Screen import Screen
@@ -14,14 +15,17 @@ class ColorPicker(Screen, ConfigListScreen, HelpableScreen):
 	"""Select an RGB color with the remote control; return #RRGGBB or None."""
 
 	skin = """
-	<screen name="ColorPicker" position="center,center" size="540,310" title="Color selection">
+	<screen name="ColorPicker" position="center,center" size="540,340" title="Color selection">
 		<widget name="config" position="20,20" size="500,120" itemHeight="40" scrollbarMode="showNever" />
 		<widget name="bar_red" position="120,30" size="385,20" zPosition="1" foregroundColor="#FF0000" backgroundColor="#303030" borderWidth="1" borderColor="#B0B0B0" />
 		<widget name="bar_green" position="120,70" size="385,20" zPosition="1" foregroundColor="#00FF00" backgroundColor="#303030" borderWidth="1" borderColor="#B0B0B0" />
 		<widget name="bar_blue" position="120,110" size="385,20" zPosition="1" foregroundColor="#0000FF" backgroundColor="#303030" borderWidth="1" borderColor="#B0B0B0" />
-		<widget name="preview" position="20,160" size="500,95" backgroundColor="#808080" transparent="0" />
-		<widget name="numberInput" position="200,185" size="140,45" zPosition="2" font="Regular;26" halign="center" valign="center" foregroundColor="#FFFFFF" backgroundColor="#303030" borderColor="#B0B0B0" borderWidth="1" />
-		<widget name="hex" position="20,265" size="500,35" font="Regular;24" halign="center" valign="center" />
+		<widget name="preview" position="20,160" size="500,60" backgroundColor="#808080" transparent="0" />
+		<widget name="hex" position="20,230" size="500,28" font="Regular;24" halign="center" valign="center" />
+		<widget name="numberInput" position="200,168" size="140,44" zPosition="2" font="Regular;26" halign="center" valign="center" foregroundColor="#FFFFFF" backgroundColor="#303030" borderColor="#B0B0B0" borderWidth="1" />
+		<widget name="sample" position="20,260" size="500,28" font="Regular;26" halign="center" valign="center" />
+		<widget source="key_red" render="Label" position="100,305" size="160,30" font="Regular;20" backgroundColor="#9f1313" halign="center" valign="center" />
+		<widget source="key_green" render="Label" position="280,305" size="160,30" font="Regular;20" backgroundColor="#176517" halign="center" valign="center" />
 	</screen>"""
 
 	def __init__(self, session, color="#808080", step=8):
@@ -47,7 +51,10 @@ class ColorPicker(Screen, ConfigListScreen, HelpableScreen):
 		self["bar_blue"] = ProgressBar()
 
 		self["preview"] = Label("")
+		self["sample"] = Label("")
 		self["hex"] = Label("")
+		self["key_red"] = StaticText(_("Cancel"))
+		self["key_green"] = StaticText(_("OK"))
 		self["numberInput"] = Label("")
 		self["numberInput"].hide()
 
@@ -68,6 +75,8 @@ class ColorPicker(Screen, ConfigListScreen, HelpableScreen):
 		actions = {
 			"ok": (self.accept, _("Confirm selected color")),
 			"cancel": (self.cancel, _("Cancel color selection")),
+			"red": (self.cancel, _("Cancel color selection")),
+			"green": (self.accept, _("Confirm selected color")),
 			"left": (self.keyLeft, _("Decrease selected RGB component by the current step")),
 			"right": (self.keyRight, _("Increase selected RGB component by the current step")),
 			"pageUp": (lambda: self.changeStep(1), _("Increase adjustment step (%s)") % ", ".join(map(str, self.steps))),
@@ -76,8 +85,8 @@ class ColorPicker(Screen, ConfigListScreen, HelpableScreen):
 		numberHelp = _("Enter RGB component (0-255), limit for digit: %ss") % ("%g" % (self.numberInputLimit / 1000))
 		actions.update({str(i): (self.enterDigit, numberHelp) for i in range(10)})
 		self["actions"] = HelpableNumberActionMap(
-			self, ["OkCancelActions", "NavigationActions", "NumberActions"], actions, -2)
-		# hide the default ConfigListScreen help entries
+			self, ["OkCancelActions", "NavigationActions", "NumberActions", "ColorActions"], actions, -2)
+		# hide the default ConfigListScreen help entries:
 		self.helpList[:] = [entry for entry in self.helpList if entry[0] is self["actions"]]
 
 		self.onLayoutFinish.append(self.initBars)
@@ -138,6 +147,7 @@ class ColorPicker(Screen, ConfigListScreen, HelpableScreen):
 				bar.instance.setForegroundColor(gRGB(value << shift))
 		color = self.getColor()
 		self["hex"].setText(color)
+		self["sample"].setText(_("Normal text") + "  |  " + (r"\c%08X%s\C" % (int(color[1:], 16), _("Colored text"))))
 		if self["preview"].instance is not None:
 			self["preview"].instance.setBackgroundColor(gRGB(int(color[1:], 16)))
 			self["preview"].instance.invalidate()
