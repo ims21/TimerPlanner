@@ -18,17 +18,23 @@ from .epgdata import collect_events, event_key, selection_index, sort_events
 from .services import TimerPlannerServiceEditor, service_name
 from .storage import load_legacy_services, load_services
 
-VERSION = "1.12"
+VERSION = "1.13"
 
-COLOR_GRAY = 0x00D0D0D0
-COLOR_RATING = 0x000080B0
-COLOR_ONGOING = 0x00B8FFE8
-COLOR_FINISHED = 0x00808080
-COLOR_BARS = 0x0000080B0
-COLOR_BARS_BORDER = 0x00808080
-COLOR_CURRENT = 0x00A0F0A0
-COLOR_RETURN = 0x00D060B0
-COLOR_LIMITS = 0x006060A0
+def loadColors():
+	global COLOR_BASE, COLOR_RATING, COLOR_ONGOING, COLOR_FINISHED
+	global COLOR_BARS, COLOR_BARS_BORDER, COLOR_CURRENT, COLOR_ORIGINAL, COLOR_LIMITS
+
+	COLOR_BASE = int(cfg.colors.base.value[1:], 16)
+	COLOR_RATING = int(cfg.colors.rating.value[1:], 16)
+	COLOR_ONGOING = int(cfg.colors.ongoing.value[1:], 16)
+	COLOR_FINISHED = int(cfg.colors.finished.value[1:], 16)
+	COLOR_BARS = int(cfg.colors.bars.value[1:], 16)
+	COLOR_BARS_BORDER = int(cfg.colors.bars_border.value[1:], 16)
+	COLOR_CURRENT = int(cfg.colors.current.value[1:], 16)
+	COLOR_ORIGINAL = int(cfg.colors.original.value[1:], 16)
+	COLOR_LIMITS = int(cfg.colors.limits.value[1:], 16)
+
+loadColors()
 
 class TimerPlannerList(EPGList):
 	"""SingleEPG rows with an additional service column and a shared event list."""
@@ -103,7 +109,7 @@ class TimerPlannerList(EPGList):
 		ended = beginTime is not None and duration is not None and beginTime + duration <= now
 		ongoing = beginTime is not None and duration is not None and beginTime <= now < beginTime + duration
 		playing = self.nav.getCurrentlyPlayingServiceReference() if ongoing else None
-		info_color = COLOR_CURRENT if playing is not None and service == playing.toString() else COLOR_GRAY
+		info_color = COLOR_CURRENT if playing is not None and service == playing.toString() else COLOR_BASE
 		event_end = self.descr_rect.x + self.sidesMargin + self.descr_rect.w
 		# progress bars for ongoing events
 		progress_width = applySkinFactor(40) if ongoing and cfg.showprogress.value else 0
@@ -133,7 +139,7 @@ class TimerPlannerList(EPGList):
 					entry.extend([None] * max(0, 10 - len(entry)))
 					entry[8] = info_color	# row in info_color
 					if index == 1 and ongoing and service == (self.return_service or (playing.toString() if playing is not None else None)):
-						entry[8] = COLOR_RETURN # colored day for original service
+						entry[8] = COLOR_ORIGINAL # colored day (only) for display original service, when plugin starts
 					entry[9] = None		# selected row: color from skin
 				elif self.showRating() and index == 3:	# rating
 					entry.extend([None] * max(0, 10 - len(entry)))
@@ -391,6 +397,7 @@ class TimerPlannerSelection(EPGSelection):
 
 	def settingsSaved(self, saved=False):
 		if saved:
+			loadColors()
 			self["list"].minimum_duration = int(cfg.minimum_duration.value)
 			self["list"].maximum_duration = int(cfg.maximum_duration.value)
 			if cfg.hide_started.value != "true":

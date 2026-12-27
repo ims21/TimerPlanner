@@ -1,7 +1,7 @@
-from Components.ActionMap import ActionMap
+from Components.ActionMap import ActionMap, HelpableActionMap
 from Components.ConfigList import ConfigListScreen
 from Components.Label import Label
-from Components.config import  ConfigSelection, configfile
+from Components.config import ConfigSelection, configfile
 from Components.Sources.StaticText import StaticText
 from Screens.Screen import Screen
 from Screens.HelpMenu import HelpableScreen
@@ -27,6 +27,8 @@ class TimerPlannerSetup(Screen, ConfigListScreen, HelpableScreen):
 		self["key_yellow"] = StaticText("")
 		self["key_blue"] = StaticText("")
 		self.setTitle(_("TimerPlanner v%s - Settings") % VERSION)
+		self.colorsEntry = ConfigSelection(default="open", choices=[("open", _("Press OK"))])
+		self.colorsChanged = False
 		self.entries = self.createSetup()
 		ConfigListScreen.__init__(self, self.entries, session=session, on_change=self.configChanged, fullUI=True)
 		self["config"].onSelectionChanged.append(self.selectionChanged)
@@ -43,10 +45,22 @@ class TimerPlannerSetup(Screen, ConfigListScreen, HelpableScreen):
 		menu.append((_("Hide events longer than"), cfg.maximum_duration, _("Default setting for the maximum duration of displayed events.")))
 		menu.append((_("Show event duration limits"), cfg.durations, _("The plugin title shows the configured duration limits used to filter events.")))
 		menu.append((_("Always show rating"), cfg.showrating, _("Show rating column regardless of the selected sorting mode.")))
+		menu.append((_("Colors"), self.colorsEntry, _("Configure the colors used by TimerPlanner.")))
 		menu.append((_("Show in extensions menu"), cfg.extensionsmenu, _("Show plugin 'TimerPlanner' in the extension menu.")))
 		menu.append((_("Show in event menu"), cfg.eventmenu, _("Show plugin 'TimerPlanner' in the event menu.")))
 		menu.append((_("Show in channels selection menu"), cfg.channelcontextmenu, _("Show plugin 'TimerPlanner' in the channel selection context menu.")))
 		return menu
+
+	def keySelect(self):
+		current = self["config"].getCurrent()
+		if current and current[1] is self.colorsEntry:
+			self.session.openWithCallback(self.colorsSetupClosed, TimerPlannerColorsSetup)
+		else:
+			ConfigListScreen.keySelect(self)
+
+	def colorsSetupClosed(self, saved=False):
+		if saved:
+			self.colorsChanged = True
 
 	def selectionChanged(self):
 		current = self["config"].getCurrent()
@@ -83,7 +97,7 @@ class TimerPlannerSetup(Screen, ConfigListScreen, HelpableScreen):
 			self.session.openWithCallback(self.cancelConfirmed, MessageBox,
 				_("Close without saving changes?"), MessageBox.TYPE_YESNO, default=False)
 		else:
-			self.close(False)
+			self.close(self.colorsChanged)
 
 	def cancelConfirmed(self, answer):
 		if answer:
@@ -92,7 +106,7 @@ class TimerPlannerSetup(Screen, ConfigListScreen, HelpableScreen):
 			cfg.currentservice.cancel()
 			cfg.showprogress.cancel()
 			cfg.update_event_status.cancel()
-			self.close(False)
+			self.close(self.colorsChanged)
 
 	def refreshPlugins(self):
 		from Components.PluginComponent import plugins
@@ -127,3 +141,80 @@ class TimerPlannerDurationSetup(TimerPlannerSetup):
 
 	def keyCancel(self):
 		self.close(None)
+
+
+class TimerPlannerColorsSetup(TimerPlannerSetup):
+	skin = """<screen name="TimerPlannerColorsSetup" position="center,center" size="600,400" title="TimerPlanner - Colors">
+		<widget source="key_red" render="Label" position="10,10" size="185,32" font="Regular;20" backgroundColor="#9f1313" halign="center" valign="center" />
+		<widget source="key_green" render="Label" position="207,10" size="185,32" font="Regular;20" backgroundColor="#176517" halign="center" valign="center" />
+		<widget source="key_yellow" render="Label" position="405,10" size="185,32" font="Regular;20" backgroundColor="#988200" halign="center" valign="center" />
+		<widget name="config" position="10,55" size="580,245" scrollbarMode="showOnDemand" />
+		<widget name="description" position="10,315" size="580,75" font="Regular;19" />
+	</screen>"""
+
+	def __init__(self, session):
+		TimerPlannerSetup.__init__(self, session)
+		self.skinName = ["TimerPlannerColorsSetup", "Setup"]
+		self.setTitle(_("TimerPlanner - Colors"))
+		self["key_yellow"].setText(_("Default"))
+		self["colorActions"] = HelpableActionMap(self, ["ColorActions"], {
+			"yellow": (self.resetColor, _("Restore to default color")),
+		}, -2)
+
+	def createSetup(self):
+		return [
+			(_("Base color"), cfg.colors.base, _("Base color for day, date, time and service name.")),
+			(_("Rating"), cfg.colors.rating, _("Color for event ratings.")),
+			(_("Ongoing events"), cfg.colors.ongoing, _("Color for titles of ongoing events.")),
+			(_("Finished events"), cfg.colors.finished, _("Color for titles of finished events.")),
+			(_("Progress bars"), cfg.colors.bars, _("Fill color of event progress bars.")),
+			(_("Progress bar borders"), cfg.colors.bars_border, _("Border color of event progress bars.")),
+			(_("Current service"), cfg.colors.current, _("Color for day, date and time of the currently playing service.")),
+			(_("Original service"), cfg.colors.original, _("Color for the day marking the service to return to when closing TimerPlanner.")),
+			(_("Duration limits"), cfg.colors.limits, _("Color for event duration limits shown in the title.")),
+		]
+
+	def keySelect(self):
+		current = self["config"].getCurrent()
+		if current:
+			from .ColorPicker import ColorPicker
+			entry = current[1]
+			self.session.openWithCallback(lambda color: self.colorPicked(color, entry),
+				ColorPicker, color=entry.value, step=8)
+
+	def colorPicked(self, color, entry):
+		if color is not None:
+			entry.value = color
+			self["config"].invalidateCurrent()
+
+	def keyLeft(self):
+		pass
+
+	def keyRight(self):
+		pass
+
+	def resetColor(self):
+		current = self["config"].getCurrent()
+		if current:
+			current[1].value = current[1].default
+			self["config"].invalidateCurrent()
+
+	def keySave(self):
+		changed = self["config"].isChanged()
+		for entry in self.entries:
+			entry[1].save()
+		configfile.save()
+		self.close(changed)
+
+	def keyCancel(self):
+		if self["config"].isChanged():
+			self.session.openWithCallback(self.cancelConfirmed, MessageBox,
+				_("Close without saving changes?"), MessageBox.TYPE_YESNO, default=False)
+		else:
+			self.close(False)
+
+	def cancelConfirmed(self, answer):
+		if answer:
+			for entry in self.entries:
+				entry[1].cancel()
+			self.close(False)
