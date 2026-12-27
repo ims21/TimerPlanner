@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TimerPlanner\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 13:17+0100\n"
+"POT-Creation-Date: 2026-12-27 14:36+0100\n"
 "PO-Revision-Date: 2026-12-22 21:02+0100\n"
 "Last-Translator: ims <ims@openpli.org>\n"
 "Language-Team: Nederlands\n"
@@ -34,15 +34,15 @@ msgstr "Leeftijdsclassificatie altijd weergeven"
 msgid "Apply"
 msgstr "Toepassen"
 
-#: ../settings.py:166
+#: ../settings.py:173
 msgid "Base color"
 msgstr ""
 
-#: ../settings.py:166
+#: ../settings.py:173
 msgid "Base color for day, date, time and service name."
 msgstr ""
 
-#: ../settings.py:171
+#: ../settings.py:178
 msgid "Border color of event progress bars."
 msgstr ""
 
@@ -50,7 +50,7 @@ msgstr ""
 msgid "Cancel"
 msgstr "Annuleren"
 
-#: ../ColorPicker.py:68
+#: ../ColorPicker.py:70
 msgid "Cancel color selection"
 msgstr ""
 
@@ -81,34 +81,39 @@ msgstr ""
 "Kan de instellingen van TimerPlanner niet opslaan:\n"
 "%s"
 
-#: ../settings.py:98 ../settings.py:212 ../services.py:291
+#: ../settings.py:98 ../settings.py:221 ../services.py:291
 msgid "Close without saving changes?"
 msgstr "Afsluiten zonder de wijzigingen op te slaan?"
 
-#: ../settings.py:172
+#: ../ColorPicker.py:33 ../ColorPicker.py:89
+#, python-format
+msgid "Color adjustment (step %d)"
+msgstr ""
+
+#: ../settings.py:179
 msgid "Color for day, date and time of the currently playing service."
 msgstr ""
 
-#: ../settings.py:174
+#: ../settings.py:181
 #, fuzzy
 msgid "Color for event duration limits shown in the plugin title."
 msgstr "Tijdelijke maximale programmaduur. Geldt totdat de plugin wordt afgesloten."
 
-#: ../settings.py:167
+#: ../settings.py:174
 #, fuzzy
 msgid "Color for event ratings."
 msgstr "Filteren op programmaduur"
 
-#: ../settings.py:173
+#: ../settings.py:180
 #, fuzzy
 msgid "Color for the day marking the service to return to when closing TimerPlanner."
 msgstr "Plaats de cursor op het programma dat momenteel wordt uitgezonden op de huidige zender bij het openen van TimerPlanner."
 
-#: ../settings.py:169
+#: ../settings.py:176
 msgid "Color for titles of finished events."
 msgstr ""
 
-#: ../settings.py:168
+#: ../settings.py:175
 #, fuzzy
 msgid "Color for titles of ongoing events."
 msgstr "Voortgangsbalken weergeven voor lopende programma's."
@@ -121,11 +126,11 @@ msgstr ""
 msgid "Configure the colors used by TimerPlanner."
 msgstr ""
 
-#: ../ColorPicker.py:67
+#: ../ColorPicker.py:69
 msgid "Confirm selected color"
 msgstr ""
 
-#: ../settings.py:172
+#: ../settings.py:179
 #, fuzzy
 msgid "Current service"
 msgstr "Cursor op huidige zender"
@@ -134,16 +139,16 @@ msgstr "Cursor op huidige zender"
 msgid "Cursor on current service"
 msgstr "Cursor op huidige zender"
 
-#: ../ColorPicker.py:72
+#: ../ColorPicker.py:74
 #, python-format
 msgid "Decrease adjustment step (%s)"
 msgstr ""
 
-#: ../ColorPicker.py:69
+#: ../ColorPicker.py:71
 msgid "Decrease selected RGB component by the current step"
 msgstr ""
 
-#: ../settings.py:159
+#: ../settings.py:169
 msgid "Default"
 msgstr ""
 
@@ -164,14 +169,14 @@ msgstr "Lijst verwijderen"
 msgid "Delete list '%s'?"
 msgstr "Lijst '%s' verwijderen?"
 
-#: ../settings.py:174
+#: ../settings.py:181
 #, fuzzy
 msgid "Duration limits"
 msgstr "Duurgrenzen voor programma's tonen"
 
-#: ../ColorPicker.py:74
+#: ../ColorPicker.py:76
 #, python-format
-msgid "Enter RGB component (0-255), time limit for digit entry: %s s"
+msgid "Enter RGB component (0-255), limit for digit: %ss"
 msgstr ""
 
 #: ../ui.py:307
@@ -186,7 +191,7 @@ msgstr "Programma's op leeftijdsclassificatie"
 msgid "Events by time"
 msgstr "Programma's op tijd"
 
-#: ../settings.py:170
+#: ../settings.py:177
 msgid "Fill color of event progress bars."
 msgstr ""
 
@@ -202,7 +207,7 @@ msgstr "Afgelopen"
 msgid "Finished and ongoing"
 msgstr "Afgelopen en lopend"
 
-#: ../settings.py:169
+#: ../settings.py:176
 #, fuzzy
 msgid "Finished events"
 msgstr "Afgelopen"
@@ -228,12 +233,12 @@ msgstr "Verberg afgelopen programma's of zowel afgelopen als lopende programma's
 msgid "Import all services from '%s'"
 msgstr "Alle zenders uit '%s' importeren"
 
-#: ../ColorPicker.py:71
+#: ../ColorPicker.py:73
 #, python-format
 msgid "Increase adjustment step (%s)"
 msgstr ""
 
-#: ../ColorPicker.py:70
+#: ../ColorPicker.py:72
 msgid "Increase selected RGB component by the current step"
 msgstr ""
 
@@ -269,12 +274,12 @@ msgstr "Geen opgeslagen zenderlijsten."
 msgid "OK: open bouquet and select a service, MENU: Import all services"
 msgstr "OK: boeket openen en zender kiezen, MENU: alle zenders importeren"
 
-#: ../settings.py:168
+#: ../settings.py:175
 #, fuzzy
 msgid "Ongoing events"
 msgstr "Programma's verbergen"
 
-#: ../settings.py:173
+#: ../settings.py:180
 #, fuzzy
 msgid "Original service"
 msgstr "Terug naar oorspronkelijke zender"
@@ -296,17 +301,17 @@ msgstr ""
 msgid "Preview service"
 msgstr "Zender bekijken"
 
-#: ../settings.py:171
+#: ../settings.py:178
 #, fuzzy
 msgid "Progress bar borders"
 msgstr "Voortgangsbalken weergeven"
 
-#: ../settings.py:170
+#: ../settings.py:177
 #, fuzzy
 msgid "Progress bars"
 msgstr "Voortgangsbalken weergeven"
 
-#: ../settings.py:167
+#: ../settings.py:174
 msgid "Rating"
 msgstr ""
 
@@ -323,7 +328,7 @@ msgstr "Verwijderen"
 msgid "Replace the current selection with list '%s'?"
 msgstr "Huidige selectie vervangen door lijst '%s'?"
 
-#: ../settings.py:161
+#: ../settings.py:160
 msgid "Restore to default color"
 msgstr ""
 
@@ -434,11 +439,6 @@ msgstr "Timer planner voor geselecteerde zenders"
 msgid "TimerPlanner"
 msgstr "TimerPlanner"
 
-#: ../settings.py:158
-#, fuzzy
-msgid "TimerPlanner - Colors"
-msgstr "TimerPlanner - Zenders"
-
 #: ../ui.py:369
 msgid "TimerPlanner - Select action"
 msgstr "TimerPlanner - Actie kiezen"
@@ -446,6 +446,10 @@ msgstr "TimerPlanner - Actie kiezen"
 #: ../services.py:97 ../services.py:155
 msgid "TimerPlanner - Services"
 msgstr "TimerPlanner - Zenders"
+
+#: ../settings.py:158
+msgid "TimerPlanner - press 'OK' to adjust the selected color"
+msgstr ""
 
 #: ../settings.py:122
 msgid "TimerPlanner - temporary settings"

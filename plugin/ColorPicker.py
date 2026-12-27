@@ -1,3 +1,5 @@
+from . import _
+
 from Components.ActionMap import HelpableNumberActionMap
 from Components.ConfigList import ConfigListScreen
 from Components.Label import Label
@@ -28,7 +30,7 @@ class ColorPicker(Screen, ConfigListScreen, HelpableScreen):
 		if not isinstance(step, int) or not 1 <= step <= 16:
 			step = 8
 		self.steps = sorted({1, 8, 16, step})
-		self.setTitle("Color selection (step %d)" % step)
+		self.setTitle(_("Color adjustment (step %d)") % step)
 		try:
 			rgb = int(color.lstrip("#"), 16) & 0xFFFFFF
 		except (AttributeError, TypeError, ValueError):
@@ -71,7 +73,7 @@ class ColorPicker(Screen, ConfigListScreen, HelpableScreen):
 			"pageUp": (lambda: self.changeStep(1), _("Increase adjustment step (%s)") % ", ".join(map(str, self.steps))),
 			"pageDown": (lambda: self.changeStep(-1), _("Decrease adjustment step (%s)") % ", ".join(map(str, reversed(self.steps)))),
 		}
-		numberHelp = _("Enter RGB component (0-255), time limit for digit entry: %s s") % ("%g" % (self.numberInputLimit / 1000))
+		numberHelp = _("Enter RGB component (0-255), limit for digit: %ss") % ("%g" % (self.numberInputLimit / 1000))
 		actions.update({str(i): (self.enterDigit, numberHelp) for i in range(10)})
 		self["actions"] = HelpableNumberActionMap(
 			self, ["OkCancelActions", "NavigationActions", "NumberActions"], actions, -2)
@@ -84,7 +86,7 @@ class ColorPicker(Screen, ConfigListScreen, HelpableScreen):
 		self.resetNumberInput()
 		for channel in (self.red, self.green, self.blue):
 			channel.increment = increment
-		self.setTitle("Color selection (step %d)" % increment)
+		self.setTitle(_("Color adjustment (step %d)") % increment)
 
 	def changeStep(self, direction):
 		self.setIncrement(self.steps[(self.steps.index(self.red.increment) + direction) % len(self.steps)])

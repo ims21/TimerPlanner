@@ -1,4 +1,4 @@
-from Components.config import config, ConfigSubsection, ConfigSelection, ConfigYesNo, ConfigText
+from Components.config import config, ConfigSubsection, ConfigSelection, ConfigYesNo, ConfigElement
 
 from . import _
 
@@ -22,18 +22,23 @@ config.plugins.timerplanner.eventmenu = ConfigYesNo(default=False)
 config.plugins.timerplanner.channelcontextmenu = ConfigYesNo(default=False)
 cfg = config.plugins.timerplanner
 
-class ConfigColor(ConfigText):
+class ConfigColor(ConfigElement):
+	def __init__(self, default):
+		ConfigElement.__init__(self)
+		self.value = self.default = default
+		self.last_value = default
+
 	def getMulti(self, selected):
 		return ("text", r"\c%08X%s\C" % (int(self.value[1:], 16), self.value[1:]))
 
 
 cfg.colors = ConfigSubsection()
-cfg.colors.base = ConfigColor(default="#D0D0D0", fixed_size=True)
-cfg.colors.rating = ConfigColor(default="#0080B0", fixed_size=True)
-cfg.colors.ongoing = ConfigColor(default="#B8FFE8", fixed_size=True)
-cfg.colors.finished = ConfigColor(default="#808080", fixed_size=True)
-cfg.colors.bars = ConfigColor(default="#0080B0", fixed_size=True)
-cfg.colors.bars_border = ConfigColor(default="#808080", fixed_size=True)
-cfg.colors.current = ConfigColor(default="#A0F0A0", fixed_size=True)
-cfg.colors.original = ConfigColor(default="#D060B0", fixed_size=True)
-cfg.colors.limits = ConfigColor(default="#6060A0", fixed_size=True)
+cfg.colors.base = ConfigColor(default="#D0D0D0")
+cfg.colors.rating = ConfigColor(default="#0080B0")
+cfg.colors.ongoing = ConfigColor(default="#B8FFE8")
+cfg.colors.finished = ConfigColor(default="#808080")
+cfg.colors.bars = ConfigColor(default="#0080B0")
+cfg.colors.bars_border = ConfigColor(default="#808080")
+cfg.colors.current = ConfigColor(default="#A0F0A0")
+cfg.colors.original = ConfigColor(default="#D060B0")
+cfg.colors.limits = ConfigColor(default="#6060A0")

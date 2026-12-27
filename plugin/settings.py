@@ -155,11 +155,18 @@ class TimerPlannerColorsSetup(TimerPlannerSetup):
 	def __init__(self, session):
 		TimerPlannerSetup.__init__(self, session)
 		self.skinName = ["TimerPlannerColorsSetup", "Setup"]
-		self.setTitle(_("TimerPlanner - Colors"))
-		self["key_yellow"].setText(_("Default"))
+		self.setTitle(_("TimerPlanner - press 'OK' to adjust the selected color"))
 		self["colorActions"] = HelpableActionMap(self, ["ColorActions"], {
 			"yellow": (self.resetColor, _("Restore to default color")),
 		}, -2)
+
+	def selectionChanged(self):
+		TimerPlannerSetup.selectionChanged(self)
+		self.updateDefaultButton()
+
+	def updateDefaultButton(self):
+		current = self["config"].getCurrent()
+		self["key_yellow"].setText(_("Default") if current and current[1].value != current[1].default else "")
 
 	def createSetup(self):
 		return [
@@ -186,6 +193,7 @@ class TimerPlannerColorsSetup(TimerPlannerSetup):
 		if color is not None:
 			entry.value = color
 			self["config"].invalidateCurrent()
+			self.updateDefaultButton()
 
 	def keyLeft(self):
 		pass
@@ -198,6 +206,7 @@ class TimerPlannerColorsSetup(TimerPlannerSetup):
 		if current:
 			current[1].value = current[1].default
 			self["config"].invalidateCurrent()
+			self.updateDefaultButton()
 
 	def keySave(self):
 		changed = self["config"].isChanged()

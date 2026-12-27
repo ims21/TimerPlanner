@@ -18,7 +18,7 @@ from .epgdata import collect_events, event_key, selection_index, sort_events
 from .services import TimerPlannerServiceEditor, service_name
 from .storage import load_legacy_services, load_services
 
-VERSION = "1.13"
+VERSION = "1.14"
 
 def loadColors():
 	global COLOR_BASE, COLOR_RATING, COLOR_ONGOING, COLOR_FINISHED

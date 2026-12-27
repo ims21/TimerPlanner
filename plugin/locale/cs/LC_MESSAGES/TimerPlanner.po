@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 13:17+0100\n"
-"PO-Revision-Date: 2026-12-27 13:21+0100\n"
+"POT-Creation-Date: 2026-12-27 14:36+0100\n"
+"PO-Revision-Date: 2026-12-27 14:37+0100\n"
 "Last-Translator: ims <ims@openpli.org>\n"
 "Language-Team: none\n"
 "Language: cs\n"
@@ -35,15 +35,15 @@ msgstr "Vždy zobrazovat minimální věk"
 msgid "Apply"
 msgstr "Použít"
 
-#: ../settings.py:166
+#: ../settings.py:173
 msgid "Base color"
 msgstr "Základní barva"
 
-#: ../settings.py:166
+#: ../settings.py:173
 msgid "Base color for day, date, time and service name."
 msgstr "Základní barva pro den, datum a čas a název programu."
 
-#: ../settings.py:171
+#: ../settings.py:178
 msgid "Border color of event progress bars."
 msgstr "Barva okraje průběhu pořadů."
 
@@ -51,7 +51,7 @@ msgstr "Barva okraje průběhu pořadů."
 msgid "Cancel"
 msgstr "Zavřít"
 
-#: ../ColorPicker.py:68
+#: ../ColorPicker.py:70
 msgid "Cancel color selection"
 msgstr "Zrušit nastavení barvy"
 
@@ -82,31 +82,36 @@ msgstr ""
 "Nelze uložit nastavení TimerPlanner:\n"
 "%s"
 
-#: ../settings.py:98 ../settings.py:212 ../services.py:291
+#: ../settings.py:98 ../settings.py:221 ../services.py:291
 msgid "Close without saving changes?"
 msgstr "Zavřít bez uložení?"
 
-#: ../settings.py:172
+#: ../ColorPicker.py:33 ../ColorPicker.py:89
+#, python-format
+msgid "Color adjustment (step %d)"
+msgstr "Nastavení barvy (krok %d)"
+
+#: ../settings.py:179
 msgid "Color for day, date and time of the currently playing service."
 msgstr "Barva pro den, datum a čas aktuálně přehrávané stanice."
 
-#: ../settings.py:174
+#: ../settings.py:181
 msgid "Color for event duration limits shown in the plugin title."
 msgstr "Barva pro nastavené limity zobrazovaných pořadů v titulku pluginu."
 
-#: ../settings.py:167
+#: ../settings.py:174
 msgid "Color for event ratings."
 msgstr "Barva pro minimální věk."
 
-#: ../settings.py:173
+#: ../settings.py:180
 msgid "Color for the day marking the service to return to when closing TimerPlanner."
 msgstr "Barva označující den u stanice, která se nastaví po ukončení pluginu."
 
-#: ../settings.py:169
+#: ../settings.py:176
 msgid "Color for titles of finished events."
 msgstr "Barva pro dokončené pořady."
 
-#: ../settings.py:168
+#: ../settings.py:175
 msgid "Color for titles of ongoing events."
 msgstr "Barva pro probíhající pořady."
 
@@ -118,11 +123,11 @@ msgstr "Barvy"
 msgid "Configure the colors used by TimerPlanner."
 msgstr "Nastavení barev používaných pluginem TimerPlanner."
 
-#: ../ColorPicker.py:67
+#: ../ColorPicker.py:69
 msgid "Confirm selected color"
 msgstr "Potvrdit zvolenou barvu"
 
-#: ../settings.py:172
+#: ../settings.py:179
 msgid "Current service"
 msgstr "Aktuální program"
 
@@ -130,16 +135,16 @@ msgstr "Aktuální program"
 msgid "Cursor on current service"
 msgstr "Kurzor na aktuální program"
 
-#: ../ColorPicker.py:72
+#: ../ColorPicker.py:74
 #, python-format
 msgid "Decrease adjustment step (%s)"
 msgstr "Snížit krok změny (%s)"
 
-#: ../ColorPicker.py:69
+#: ../ColorPicker.py:71
 msgid "Decrease selected RGB component by the current step"
 msgstr "Snížit hodnotu vybrané barevné složky o aktuální krok"
 
-#: ../settings.py:159
+#: ../settings.py:169
 msgid "Default"
 msgstr "Výchozí"
 
@@ -160,14 +165,14 @@ msgstr "Smazat seznam"
 msgid "Delete list '%s'?"
 msgstr "Opravdu smazat seznam '%s'?"
 
-#: ../settings.py:174
+#: ../settings.py:181
 msgid "Duration limits"
 msgstr "Limity pořadů"
 
-#: ../ColorPicker.py:74
+#: ../ColorPicker.py:76
 #, python-format
-msgid "Enter RGB component (0-255), time limit for digit entry: %s s"
-msgstr "Zadání hodnoty barevné složky (0-255), časový limit na číslici: %ss"
+msgid "Enter RGB component (0-255), limit for digit: %ss"
+msgstr "Zadání barevné složky (0-255), limit na číslici: %ss"
 
 #: ../ui.py:307
 msgid "Events alphabetically"
@@ -181,7 +186,7 @@ msgstr "události podle věku"
 msgid "Events by time"
 msgstr "události podle času"
 
-#: ../settings.py:170
+#: ../settings.py:177
 msgid "Fill color of event progress bars."
 msgstr "Barva výplně průběhů pořadů."
 
@@ -197,7 +202,7 @@ msgstr "Dokončené"
 msgid "Finished and ongoing"
 msgstr "Dokončené a probíhající"
 
-#: ../settings.py:169
+#: ../settings.py:176
 msgid "Finished events"
 msgstr "Dokončené pořady"
 
@@ -222,12 +227,12 @@ msgstr "Skrývat dokončené pořady nebo dokončené a probíhající pořady."
 msgid "Import all services from '%s'"
 msgstr "Importovat všechny programy z '%s'"
 
-#: ../ColorPicker.py:71
+#: ../ColorPicker.py:73
 #, python-format
 msgid "Increase adjustment step (%s)"
 msgstr "Zvýšit krok změny (%s)"
 
-#: ../ColorPicker.py:70
+#: ../ColorPicker.py:72
 msgid "Increase selected RGB component by the current step"
 msgstr "Zvýšit hodnotu vybrané barevné složky o aktuální krok"
 
@@ -263,11 +268,11 @@ msgstr "Žádný uložený seznam."
 msgid "OK: open bouquet and select a service, MENU: Import all services"
 msgstr "OK: otevřít přehled a vybrat program, MENU: importovat všechny programy"
 
-#: ../settings.py:168
+#: ../settings.py:175
 msgid "Ongoing events"
 msgstr "Probíhající pořady"
 
-#: ../settings.py:173
+#: ../settings.py:180
 msgid "Original service"
 msgstr "Původní program"
 
@@ -288,15 +293,15 @@ msgstr ""
 msgid "Preview service"
 msgstr "Náhled programu"
 
-#: ../settings.py:171
+#: ../settings.py:178
 msgid "Progress bar borders"
 msgstr "Okraj průběhů"
 
-#: ../settings.py:170
+#: ../settings.py:177
 msgid "Progress bars"
 msgstr "Průběhy"
 
-#: ../settings.py:167
+#: ../settings.py:174
 msgid "Rating"
 msgstr ""
 
@@ -313,7 +318,7 @@ msgstr "Smazat"
 msgid "Replace the current selection with list '%s'?"
 msgstr "Nahradit aktuální výběr seznamem '%s'?"
 
-#: ../settings.py:161
+#: ../settings.py:160
 msgid "Restore to default color"
 msgstr "Obnovit výchozí barvu"
 
@@ -425,10 +430,6 @@ msgstr "Plánovač časovačů pro zvolené programy"
 msgid "TimerPlanner"
 msgstr "TimerPlanner"
 
-#: ../settings.py:158
-msgid "TimerPlanner - Colors"
-msgstr "TimerPlanner - barvy"
-
 #: ../ui.py:369
 msgid "TimerPlanner - Select action"
 msgstr "TimerPlanner - zvolte akci"
@@ -436,6 +437,10 @@ msgstr "TimerPlanner - zvolte akci"
 #: ../services.py:97 ../services.py:155
 msgid "TimerPlanner - Services"
 msgstr "TimerPlanner - programy"
+
+#: ../settings.py:158
+msgid "TimerPlanner - press 'OK' to adjust the selected color"
+msgstr "TimerPlanner - stiskněte 'OK' pro nastavení vybrané barvy"
 
 #: ../settings.py:122
 msgid "TimerPlanner - temporary settings"
