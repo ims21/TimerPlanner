@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 20:59+0100\n"
-"PO-Revision-Date: 2026-12-22 20:59+0100\n"
+"POT-Creation-Date: 2026-12-27 13:17+0100\n"
+"PO-Revision-Date: 2026-12-27 13:21+0100\n"
 "Last-Translator: ims <ims@openpli.org>\n"
 "Language-Team: none\n"
 "Language: cs\n"
@@ -27,17 +27,33 @@ msgstr ""
 msgid "Add"
 msgstr "Přidat"
 
-#: ../settings.py:45
+#: ../settings.py:47
 msgid "Always show rating"
 msgstr "Vždy zobrazovat minimální věk"
 
-#: ../settings.py:116
+#: ../settings.py:130
 msgid "Apply"
 msgstr "Použít"
+
+#: ../settings.py:166
+msgid "Base color"
+msgstr "Základní barva"
+
+#: ../settings.py:166
+msgid "Base color for day, date, time and service name."
+msgstr "Základní barva pro den, datum a čas a název programu."
+
+#: ../settings.py:171
+msgid "Border color of event progress bars."
+msgstr "Barva okraje průběhu pořadů."
 
 #: ../services.py:115
 msgid "Cancel"
 msgstr "Zavřít"
+
+#: ../ColorPicker.py:68
+msgid "Cancel color selection"
+msgstr "Zrušit nastavení barvy"
 
 #: ../services.py:167
 #, python-format
@@ -48,7 +64,7 @@ msgstr ""
 "Operace se seznamem programů se nezdařila:\n"
 "%s"
 
-#: ../ui.py:271 ../services.py:140
+#: ../ui.py:278 ../services.py:140
 #, python-format
 msgid ""
 "Cannot load TimerPlanner settings:\n"
@@ -66,19 +82,72 @@ msgstr ""
 "Nelze uložit nastavení TimerPlanner:\n"
 "%s"
 
-#: ../settings.py:84 ../services.py:291
+#: ../settings.py:98 ../settings.py:212 ../services.py:291
 msgid "Close without saving changes?"
 msgstr "Zavřít bez uložení?"
 
-#: ../settings.py:40
+#: ../settings.py:172
+msgid "Color for day, date and time of the currently playing service."
+msgstr "Barva pro den, datum a čas aktuálně přehrávané stanice."
+
+#: ../settings.py:174
+msgid "Color for event duration limits shown in the plugin title."
+msgstr "Barva pro nastavené limity zobrazovaných pořadů v titulku pluginu."
+
+#: ../settings.py:167
+msgid "Color for event ratings."
+msgstr "Barva pro minimální věk."
+
+#: ../settings.py:173
+msgid "Color for the day marking the service to return to when closing TimerPlanner."
+msgstr "Barva označující den u stanice, která se nastaví po ukončení pluginu."
+
+#: ../settings.py:169
+msgid "Color for titles of finished events."
+msgstr "Barva pro dokončené pořady."
+
+#: ../settings.py:168
+msgid "Color for titles of ongoing events."
+msgstr "Barva pro probíhající pořady."
+
+#: ../settings.py:48
+msgid "Colors"
+msgstr "Barvy"
+
+#: ../settings.py:48
+msgid "Configure the colors used by TimerPlanner."
+msgstr "Nastavení barev používaných pluginem TimerPlanner."
+
+#: ../ColorPicker.py:67
+msgid "Confirm selected color"
+msgstr "Potvrdit zvolenou barvu"
+
+#: ../settings.py:172
+msgid "Current service"
+msgstr "Aktuální program"
+
+#: ../settings.py:42
 msgid "Cursor on current service"
 msgstr "Kurzor na aktuální program"
 
-#: ../settings.py:43
+#: ../ColorPicker.py:72
+#, python-format
+msgid "Decrease adjustment step (%s)"
+msgstr "Snížit krok změny (%s)"
+
+#: ../ColorPicker.py:69
+msgid "Decrease selected RGB component by the current step"
+msgstr "Snížit hodnotu vybrané barevné složky o aktuální krok"
+
+#: ../settings.py:159
+msgid "Default"
+msgstr "Výchozí"
+
+#: ../settings.py:45
 msgid "Default setting for the maximum duration of displayed events."
 msgstr "Výchozí nastavení pro maximální délku zobrazovaných pořadů."
 
-#: ../settings.py:42
+#: ../settings.py:44
 msgid "Default setting for the minimum duration of displayed events."
 msgstr "Výchozí nastavení pro minimální délku zobrazovaných pořadů."
 
@@ -91,19 +160,32 @@ msgstr "Smazat seznam"
 msgid "Delete list '%s'?"
 msgstr "Opravdu smazat seznam '%s'?"
 
-#: ../ui.py:300
+#: ../settings.py:174
+msgid "Duration limits"
+msgstr "Limity pořadů"
+
+#: ../ColorPicker.py:74
+#, python-format
+msgid "Enter RGB component (0-255), time limit for digit entry: %s s"
+msgstr "Zadání hodnoty barevné složky (0-255), časový limit na číslici: %ss"
+
+#: ../ui.py:307
 msgid "Events alphabetically"
 msgstr "události abecedně"
 
-#: ../ui.py:300
+#: ../ui.py:307
 msgid "Events by rating"
 msgstr "události podle věku"
 
-#: ../ui.py:300
+#: ../ui.py:307
 msgid "Events by time"
 msgstr "události podle času"
 
-#: ../ui.py:239
+#: ../settings.py:170
+msgid "Fill color of event progress bars."
+msgstr "Barva výplně průběhů pořadů."
+
+#: ../ui.py:246
 msgid "Filter by event duration"
 msgstr "Filtr pro délku pořadů"
 
@@ -115,19 +197,23 @@ msgstr "Dokončené"
 msgid "Finished and ongoing"
 msgstr "Dokončené a probíhající"
 
-#: ../settings.py:37
+#: ../settings.py:169
+msgid "Finished events"
+msgstr "Dokončené pořady"
+
+#: ../settings.py:39
 msgid "Hide events"
 msgstr "Skrývat pořady"
 
-#: ../settings.py:43 ../settings.py:113
+#: ../settings.py:45 ../settings.py:127
 msgid "Hide events longer than"
 msgstr "Nezobrazovat pořady delší než"
 
-#: ../settings.py:42 ../settings.py:112
+#: ../settings.py:44 ../settings.py:126
 msgid "Hide events shorter than"
 msgstr "Nezobrazovat pořady kratší než"
 
-#: ../settings.py:37
+#: ../settings.py:39
 msgid "Hide finished events, or both finished and ongoing events."
 msgstr "Skrývat dokončené pořady nebo dokončené a probíhající pořady."
 
@@ -135,6 +221,15 @@ msgstr "Skrývat dokončené pořady nebo dokončené a probíhající pořady."
 #, python-format
 msgid "Import all services from '%s'"
 msgstr "Importovat všechny programy z '%s'"
+
+#: ../ColorPicker.py:71
+#, python-format
+msgid "Increase adjustment step (%s)"
+msgstr "Zvýšit krok změny (%s)"
+
+#: ../ColorPicker.py:70
+msgid "Increase selected RGB component by the current step"
+msgstr "Zvýšit hodnotu vybrané barevné složky o aktuální krok"
 
 #: ../services.py:172
 msgid "List name"
@@ -148,7 +243,7 @@ msgstr "Načíst seznam"
 msgid "MENU"
 msgstr ""
 
-#: ../settings.py:63
+#: ../settings.py:77
 msgid "Maximum event duration must not be shorter than minimum event duration."
 msgstr "Nastavená maximální délka nesmí být kratší než nastavené minimum."
 
@@ -168,6 +263,14 @@ msgstr "Žádný uložený seznam."
 msgid "OK: open bouquet and select a service, MENU: Import all services"
 msgstr "OK: otevřít přehled a vybrat program, MENU: importovat všechny programy"
 
+#: ../settings.py:168
+msgid "Ongoing events"
+msgstr "Probíhající pořady"
+
+#: ../settings.py:173
+msgid "Original service"
+msgstr "Původní program"
+
 #: ../services.py:185
 #, python-format
 msgid "Overwrite list '%s'?"
@@ -177,11 +280,27 @@ msgstr "Přepsat seznam %s?"
 msgid "Press BLUE to add a service from a bouquet."
 msgstr "Pro přidání programu z přehledu stiskněte Modré."
 
-#: ../ui.py:235
+#: ../settings.py:30
+msgid "Press OK"
+msgstr ""
+
+#: ../ui.py:242
 msgid "Preview service"
 msgstr "Náhled programu"
 
-#: ../ui.py:240
+#: ../settings.py:171
+msgid "Progress bar borders"
+msgstr "Okraj průběhů"
+
+#: ../settings.py:170
+msgid "Progress bars"
+msgstr "Průběhy"
+
+#: ../settings.py:167
+msgid "Rating"
+msgstr ""
+
+#: ../ui.py:247
 msgid "Refresh EPG"
 msgstr ""
 
@@ -194,7 +313,11 @@ msgstr "Smazat"
 msgid "Replace the current selection with list '%s'?"
 msgstr "Nahradit aktuální výběr seznamem '%s'?"
 
-#: ../ui.py:236
+#: ../settings.py:161
+msgid "Restore to default color"
+msgstr "Obnovit výchozí barvu"
+
+#: ../ui.py:243
 msgid "Return to original service"
 msgstr "Návrat na původní program"
 
@@ -210,7 +333,7 @@ msgstr "Uložit jako seznam"
 msgid "Select service for TimerPlanner"
 msgstr "Vyberte program pro TimerPlanner"
 
-#: ../ui.py:244
+#: ../ui.py:251
 msgid "Services"
 msgstr "Programy"
 
@@ -222,11 +345,11 @@ msgstr[0] "Program: %d"
 msgstr[1] "Programy: %d"
 msgstr[2] "Programů: %d"
 
-#: ../settings.py:40
+#: ../settings.py:42
 msgid "Set cursor to the currently playing event when opening TimerPlanner."
 msgstr "Při otevření pluginu umístit kurzor na právě přehrávaný pořad."
 
-#: ../ui.py:350 ../services.py:159
+#: ../ui.py:363 ../services.py:159
 msgid "Settings"
 msgstr "Nastavení"
 
@@ -234,55 +357,55 @@ msgstr "Nastavení"
 msgid "Settings could not be loaded. Fix the settings file before saving."
 msgstr "Nastavení se nepodařilo načíst. Před uložením opravte soubor s nastavením."
 
-#: ../settings.py:44
+#: ../settings.py:46
 msgid "Show event duration limits"
 msgstr "Zobrazovat limity délky pořadů"
 
-#: ../settings.py:39
+#: ../settings.py:41
 msgid "Show event progress bars for ongoing events."
 msgstr "Zobrazuje se stav u probíhajících pořadů."
 
-#: ../settings.py:48
+#: ../settings.py:51
 msgid "Show in channels selection menu"
 msgstr "Zobrazovat v menu výběru kanálů"
 
-#: ../settings.py:47
+#: ../settings.py:50
 msgid "Show in event menu"
 msgstr "Zobrazovat v event menu"
 
-#: ../settings.py:46
+#: ../settings.py:49
 msgid "Show in extensions menu"
 msgstr "Zobrazovat v menu rozšíření"
 
-#: ../settings.py:48
+#: ../settings.py:51
 msgid "Show plugin 'TimerPlanner' in the channel selection context menu."
 msgstr "Zobrazovat plugin 'TimerPlanner' v menu výběru kanálů."
 
-#: ../settings.py:47
+#: ../settings.py:50
 msgid "Show plugin 'TimerPlanner' in the event menu."
 msgstr "Zobrazovat plugin 'TimerPlanner' v event menu."
 
-#: ../settings.py:46
+#: ../settings.py:49
 msgid "Show plugin 'TimerPlanner' in the extension menu."
 msgstr "Zobrazovat plugin 'TimerPlanner' v menu rozšíření."
 
-#: ../settings.py:39
+#: ../settings.py:41
 msgid "Show progress bars"
 msgstr "Zobrazovat průběhy"
 
-#: ../settings.py:45
+#: ../settings.py:47
 msgid "Show rating column regardless of the selected sorting mode."
 msgstr "Zobrazovat sloupec s minimálním věkem vždy, bez ohledu na režim třídění."
 
-#: ../settings.py:113
+#: ../settings.py:127
 msgid "Temporary maximum event duration. Valid until the plugin is closed."
 msgstr "Maximální dočasná délka zobrazovaných pořadů. Platí do vypnutí pluginu."
 
-#: ../settings.py:112
+#: ../settings.py:126
 msgid "Temporary minimum event duration. Valid until the plugin is closed."
 msgstr "Minimální dočasná délka zobrazovaných pořadů. Platí do vypnutí pluginu."
 
-#: ../settings.py:44
+#: ../settings.py:46
 msgid "The plugin title shows the configured duration limits used to filter events."
 msgstr "V titulku pluginu se zobrazují nastavené limity délky pořadů používané pro jejich filtrování."
 
@@ -290,7 +413,7 @@ msgstr "V titulku pluginu se zobrazují nastavené limity délky pořadů použ�
 msgid "This service is already selected."
 msgstr "Tento program je již vybrán."
 
-#: ../ui.py:348
+#: ../ui.py:355
 msgid "Timer Overview"
 msgstr ""
 
@@ -302,7 +425,11 @@ msgstr "Plánovač časovačů pro zvolené programy"
 msgid "TimerPlanner"
 msgstr "TimerPlanner"
 
-#: ../ui.py:356
+#: ../settings.py:158
+msgid "TimerPlanner - Colors"
+msgstr "TimerPlanner - barvy"
+
+#: ../ui.py:369
 msgid "TimerPlanner - Select action"
 msgstr "TimerPlanner - zvolte akci"
 
@@ -310,7 +437,7 @@ msgstr "TimerPlanner - zvolte akci"
 msgid "TimerPlanner - Services"
 msgstr "TimerPlanner - programy"
 
-#: ../settings.py:108
+#: ../settings.py:122
 msgid "TimerPlanner - temporary settings"
 msgstr "TimerPlanner - dočasná nastavení"
 
@@ -319,32 +446,32 @@ msgstr "TimerPlanner - dočasná nastavení"
 msgid "TimerPlanner v%s - Settings"
 msgstr "TimerPlanner v%s - nastavení"
 
-#: ../settings.py:41
+#: ../settings.py:43
 msgid "Update event status every minute"
 msgstr "Aktualizace stavu událostí každou minutu"
 
-#: ../settings.py:41
+#: ../settings.py:43
 msgid "Update progress bars and event colors every minute without reloading EPG data. A full update, including reloading EPG data, is performed by pressing '5'."
 msgstr "Aktualizovat průběhy a barvy událostí každou minutu bez nového načítání EPG dat. Aktualizace včetně nového načtení EPG dat se provádí klávesou '5'."
 
-#: ../ui.py:245 ../ui.py:480
+#: ../ui.py:252 ../ui.py:504
 msgid "Zap"
 msgstr "Přepnout"
 
-#: ../ui.py:314
+#: ../ui.py:321
 #, python-format
 msgid "from %s"
 msgstr "od %s"
 
-#: ../ui.py:312
+#: ../ui.py:319
 msgid "length"
 msgstr "délka"
 
-#: ../ui.py:317
+#: ../ui.py:324
 msgid "minutes"
 msgstr "minut"
 
-#: ../ui.py:316
+#: ../ui.py:323
 #, python-format
 msgid "to %s"
 msgstr "do %s"

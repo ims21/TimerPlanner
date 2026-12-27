@@ -66,12 +66,12 @@ class ColorPicker(Screen, ConfigListScreen, HelpableScreen):
 		actions = {
 			"ok": (self.accept, _("Confirm selected color")),
 			"cancel": (self.cancel, _("Cancel color selection")),
-			"left": (self.keyLeft, _("Decrease selected RGB value by the current step")),
-			"right": (self.keyRight, _("Increase selected RGB value by the current step")),
+			"left": (self.keyLeft, _("Decrease selected RGB component by the current step")),
+			"right": (self.keyRight, _("Increase selected RGB component by the current step")),
 			"pageUp": (lambda: self.changeStep(1), _("Increase adjustment step (%s)") % ", ".join(map(str, self.steps))),
 			"pageDown": (lambda: self.changeStep(-1), _("Decrease adjustment step (%s)") % ", ".join(map(str, reversed(self.steps)))),
 		}
-		numberHelp = _("Enter RGB value (0-255), time limit for digit entry: %s s") % ("%g" % (self.numberInputLimit / 1000))
+		numberHelp = _("Enter RGB component (0-255), time limit for digit entry: %s s") % ("%g" % (self.numberInputLimit / 1000))
 		actions.update({str(i): (self.enterDigit, numberHelp) for i in range(10)})
 		self["actions"] = HelpableNumberActionMap(
 			self, ["OkCancelActions", "NavigationActions", "NumberActions"], actions, -2)

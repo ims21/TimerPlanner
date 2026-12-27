@@ -171,7 +171,7 @@ class TimerPlannerColorsSetup(TimerPlannerSetup):
 			(_("Progress bar borders"), cfg.colors.bars_border, _("Border color of event progress bars.")),
 			(_("Current service"), cfg.colors.current, _("Color for day, date and time of the currently playing service.")),
 			(_("Original service"), cfg.colors.original, _("Color for the day marking the service to return to when closing TimerPlanner.")),
-			(_("Duration limits"), cfg.colors.limits, _("Color for event duration limits shown in the title.")),
+			(_("Duration limits"), cfg.colors.limits, _("Color for event duration limits shown in the plugin title.")),
 		]
 
 	def keySelect(self):
