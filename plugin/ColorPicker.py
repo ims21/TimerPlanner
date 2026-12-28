@@ -15,7 +15,7 @@ class ColorPicker(Screen, ConfigListScreen, HelpableScreen):
 	"""Select an RGB color with the remote control; return #RRGGBB or None."""
 
 	skin = """
-	<screen name="ColorPicker" position="center,center" size="540,340" title="Color selection">
+	<screen name="ColorPicker" position="center,center" size="540,350" title="Color adjustment">
 		<widget name="config" position="20,20" size="500,120" itemHeight="40" scrollbarMode="showNever" />
 		<widget name="bar_red" position="120,30" size="385,20" zPosition="1" foregroundColor="#FF0000" backgroundColor="#303030" borderWidth="1" borderColor="#B0B0B0" />
 		<widget name="bar_green" position="120,70" size="385,20" zPosition="1" foregroundColor="#00FF00" backgroundColor="#303030" borderWidth="1" borderColor="#B0B0B0" />
