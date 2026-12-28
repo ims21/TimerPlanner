@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 19:11+0100\n"
+"POT-Creation-Date: 2026-12-28 16:52+0100\n"
 "PO-Revision-Date: 2026-12-27 19:12+0100\n"
 "Last-Translator: ims <ims@openpli.org>\n"
 "Language-Team: none\n"
@@ -47,13 +47,9 @@ msgstr "Základní barva pro den, datum a čas a název programu."
 msgid "Border color of event progress bars."
 msgstr "Barva okraje průběhu pořadů."
 
-#: ../ColorPicker.py:56 ../services.py:115
+#: ../services.py:115
 msgid "Cancel"
 msgstr "Zavřít"
-
-#: ../ColorPicker.py:77 ../ColorPicker.py:78
-msgid "Cancel color selection"
-msgstr "Zrušit nastavení barvy"
 
 #: ../services.py:167
 #, python-format
@@ -86,11 +82,6 @@ msgstr ""
 msgid "Close without saving changes?"
 msgstr "Zavřít bez uložení?"
 
-#: ../ColorPicker.py:37 ../ColorPicker.py:98
-#, python-format
-msgid "Color adjustment (step %d)"
-msgstr "Nastavení barvy (krok %d)"
-
 #: ../settings.py:179
 msgid "Color for day, date and time of the currently playing service."
 msgstr "Barva pro den, datum a čas aktuálně přehrávané stanice."
@@ -115,10 +106,6 @@ msgstr "Barva pro dokončené pořady."
 msgid "Color for titles of ongoing events."
 msgstr "Barva pro probíhající pořady."
 
-#: ../ColorPicker.py:150
-msgid "Colored text"
-msgstr "Barevný text"
-
 #: ../settings.py:48
 msgid "Colors"
 msgstr "Barvy"
@@ -127,10 +114,6 @@ msgstr "Barvy"
 msgid "Configure the colors used by TimerPlanner."
 msgstr "Nastavení barev používaných pluginem TimerPlanner."
 
-#: ../ColorPicker.py:76 ../ColorPicker.py:79
-msgid "Confirm selected color"
-msgstr "Potvrdit zvolenou barvu"
-
 #: ../settings.py:179
 msgid "Current service"
 msgstr "Aktuální program"
@@ -138,15 +121,6 @@ msgstr "Aktuální program"
 #: ../settings.py:42
 msgid "Cursor on current service"
 msgstr "Kurzor na aktuální program"
-
-#: ../ColorPicker.py:83
-#, python-format
-msgid "Decrease adjustment step (%s)"
-msgstr "Snížit krok změny (%s)"
-
-#: ../ColorPicker.py:80
-msgid "Decrease selected RGB component by the current step"
-msgstr "Snížit hodnotu vybrané barevné složky o aktuální krok"
 
 #: ../settings.py:169
 msgid "Default"
@@ -172,11 +146,6 @@ msgstr "Opravdu smazat seznam '%s'?"
 #: ../settings.py:181
 msgid "Duration limits"
 msgstr "Limity pořadů"
-
-#: ../ColorPicker.py:85
-#, python-format
-msgid "Enter RGB component (0-255), limit for digit: %ss"
-msgstr "Zadání barevné složky (0-255), limit na číslici: %ss"
 
 #: ../ui.py:307
 msgid "Events alphabetically"
@@ -231,15 +200,6 @@ msgstr "Skrývat dokončené pořady nebo dokončené a probíhající pořady."
 msgid "Import all services from '%s'"
 msgstr "Importovat všechny programy z '%s'"
 
-#: ../ColorPicker.py:82
-#, python-format
-msgid "Increase adjustment step (%s)"
-msgstr "Zvýšit krok změny (%s)"
-
-#: ../ColorPicker.py:81
-msgid "Increase selected RGB component by the current step"
-msgstr "Zvýšit hodnotu vybrané barevné složky o aktuální krok"
-
 #: ../services.py:172
 msgid "List name"
 msgstr "Název pro seznam"
@@ -267,14 +227,6 @@ msgstr "Bez omezení"
 #: ../services.py:205
 msgid "No saved service lists."
 msgstr "Žádný uložený seznam."
-
-#: ../ColorPicker.py:150
-msgid "Normal text"
-msgstr "Normální text"
-
-#: ../ColorPicker.py:57
-msgid "OK"
-msgstr ""
 
 #: ../services.py:46
 msgid "OK: open bouquet and select a service, MENU: Import all services"
@@ -366,7 +318,7 @@ msgstr[2] "Programů: %d"
 msgid "Set cursor to the currently playing event when opening TimerPlanner."
 msgstr "Při otevření pluginu umístit kurzor na právě přehrávaný pořad."
 
-#: ../ui.py:363 ../services.py:159
+#: ../ui.py:358 ../services.py:159
 msgid "Settings"
 msgstr "Nastavení"
 
@@ -442,7 +394,7 @@ msgstr "Plánovač časovačů pro zvolené programy"
 msgid "TimerPlanner"
 msgstr "TimerPlanner"
 
-#: ../ui.py:369
+#: ../ui.py:364
 msgid "TimerPlanner - Select action"
 msgstr "TimerPlanner - zvolte akci"
 
@@ -471,7 +423,7 @@ msgstr "Aktualizace stavu událostí každou minutu"
 msgid "Update progress bars and event colors every minute without reloading EPG data. A full update, including reloading EPG data, is performed by pressing '5'."
 msgstr "Aktualizovat průběhy a barvy událostí každou minutu bez nového načítání EPG dat. Aktualizace včetně nového načtení EPG dat se provádí klávesou '5'."
 
-#: ../ui.py:252 ../ui.py:504
+#: ../ui.py:252 ../ui.py:489
 msgid "Zap"
 msgstr "Přepnout"
 

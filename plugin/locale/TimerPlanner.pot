@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 19:11+0100\n"
+"POT-Creation-Date: 2026-12-28 16:52+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -47,12 +47,8 @@ msgstr ""
 msgid "Border color of event progress bars."
 msgstr ""
 
-#: ../ColorPicker.py:56 ../services.py:115
+#: ../services.py:115
 msgid "Cancel"
-msgstr ""
-
-#: ../ColorPicker.py:77 ../ColorPicker.py:78
-msgid "Cancel color selection"
 msgstr ""
 
 #: ../services.py:167
@@ -80,11 +76,6 @@ msgstr ""
 msgid "Close without saving changes?"
 msgstr ""
 
-#: ../ColorPicker.py:37 ../ColorPicker.py:98
-#, python-format
-msgid "Color adjustment (step %d)"
-msgstr ""
-
 #: ../settings.py:179
 msgid "Color for day, date and time of the currently playing service."
 msgstr ""
@@ -109,10 +100,6 @@ msgstr ""
 msgid "Color for titles of ongoing events."
 msgstr ""
 
-#: ../ColorPicker.py:150
-msgid "Colored text"
-msgstr ""
-
 #: ../settings.py:48
 msgid "Colors"
 msgstr ""
@@ -121,25 +108,12 @@ msgstr ""
 msgid "Configure the colors used by TimerPlanner."
 msgstr ""
 
-#: ../ColorPicker.py:76 ../ColorPicker.py:79
-msgid "Confirm selected color"
-msgstr ""
-
 #: ../settings.py:179
 msgid "Current service"
 msgstr ""
 
 #: ../settings.py:42
 msgid "Cursor on current service"
-msgstr ""
-
-#: ../ColorPicker.py:83
-#, python-format
-msgid "Decrease adjustment step (%s)"
-msgstr ""
-
-#: ../ColorPicker.py:80
-msgid "Decrease selected RGB component by the current step"
 msgstr ""
 
 #: ../settings.py:169
@@ -165,11 +139,6 @@ msgstr ""
 
 #: ../settings.py:181
 msgid "Duration limits"
-msgstr ""
-
-#: ../ColorPicker.py:85
-#, python-format
-msgid "Enter RGB component (0-255), limit for digit: %ss"
 msgstr ""
 
 #: ../ui.py:307
@@ -225,15 +194,6 @@ msgstr ""
 msgid "Import all services from '%s'"
 msgstr ""
 
-#: ../ColorPicker.py:82
-#, python-format
-msgid "Increase adjustment step (%s)"
-msgstr ""
-
-#: ../ColorPicker.py:81
-msgid "Increase selected RGB component by the current step"
-msgstr ""
-
 #: ../services.py:172
 msgid "List name"
 msgstr ""
@@ -260,14 +220,6 @@ msgstr ""
 
 #: ../services.py:205
 msgid "No saved service lists."
-msgstr ""
-
-#: ../ColorPicker.py:150
-msgid "Normal text"
-msgstr ""
-
-#: ../ColorPicker.py:57
-msgid "OK"
 msgstr ""
 
 #: ../services.py:46
@@ -359,7 +311,7 @@ msgstr[1] ""
 msgid "Set cursor to the currently playing event when opening TimerPlanner."
 msgstr ""
 
-#: ../ui.py:363 ../services.py:159
+#: ../ui.py:358 ../services.py:159
 msgid "Settings"
 msgstr ""
 
@@ -435,7 +387,7 @@ msgstr ""
 msgid "TimerPlanner"
 msgstr ""
 
-#: ../ui.py:369
+#: ../ui.py:364
 msgid "TimerPlanner - Select action"
 msgstr ""
 
@@ -464,7 +416,7 @@ msgstr ""
 msgid "Update progress bars and event colors every minute without reloading EPG data. A full update, including reloading EPG data, is performed by pressing '5'."
 msgstr ""
 
-#: ../ui.py:252 ../ui.py:504
+#: ../ui.py:252 ../ui.py:489
 msgid "Zap"
 msgstr ""
 
