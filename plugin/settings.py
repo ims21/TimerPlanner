@@ -184,7 +184,7 @@ class TimerPlannerColorsSetup(TimerPlannerSetup):
 	def keySelect(self):
 		current = self["config"].getCurrent()
 		if current:
-			from .ColorPicker import ColorPicker
+			from Screens.ColorPicker import ColorPicker
 			entry = current[1]
 			self.session.openWithCallback(lambda color: self.colorPicked(color, entry),
 				ColorPicker, color=entry.value, step=8)

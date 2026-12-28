@@ -355,11 +355,6 @@ class TimerPlannerSelection(EPGSelection):
 		menu.append((_("Timer Overview"), self.openTimerOverview))
 		keys = (["1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "red", "green", "yellow", "blue"] + ["dummy"] * len(menu))[:len(menu)]
 
-# for ColorPicker - begin
-		menu.append(("Color picker (test)", self.openColorPicker))
-		keys.append("dummy")
-# for ColorPicker - end
-
 		menu.append((_("Settings"), self.openSettings))
 		keys.append("menu")
 		def selected(choice):
@@ -367,16 +362,6 @@ class TimerPlannerSelection(EPGSelection):
 				choice[1]()
 		dialog = self.session.openWithCallback(selected, ChoiceBox, list=menu, keys=keys)
 		dialog.setTitle(_("TimerPlanner - Select action"))
-
-# for ColorPicker - begin
-	def openColorPicker(self):
-		from .ColorPicker import ColorPicker
-		self.session.openWithCallback(self.colorPicked, ColorPicker, color="#808080", step=8)
-
-	def colorPicked(self, color):
-		if color is not None:
-			self.session.open(MessageBox, "Selected color: %s" % color, MessageBox.TYPE_INFO)
-# for ColorPicker - end
 
 	def openDurationFilter(self):
 		from .settings import TimerPlannerDurationSetup
